@@ -1,8 +1,8 @@
 {
- "versione": "2.20.78",
- "sha256": "2031dd7b9d221774ebe7d4ee952f5cab20676667e9c00e734ab70304a811426f",
- "firma": "tvyc7aNgsSbyBiqhG6cX9TEnYOTOLrYfLCTaHhNDk12grRmNUufJIGe7DNT4YrXrq4GCpFsju4PcIH6farXWAA==",
- "note": "Movimenti magazzino: colonne 'Importo riga (netto IVA)' e 'Importo riga (IVA inclusa)'",
+ "versione": "2.20.79",
+ "sha256": "77fcc861f30dce50e0b3ecc75597d2759c0da187be0e92baa46068a866ee24a5",
+ "firma": "rbFGnPvC8Ay5NI+D66/zNky9svabLEUKGqXmpQ+HGQd0Gs1b7Cs8xBsEEUWNytyUgOKiQlG4Oh4bLprSfkBwCg==",
+ "note": "Magazzino: pulsante 🔍 per cercare il prodotto o il cliente/fornitore nel pannello 'Mostra solo'",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.78.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.79.gdlupd"
 }
