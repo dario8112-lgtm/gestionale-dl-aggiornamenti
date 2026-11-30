@@ -1,8 +1,8 @@
 {
- "versione": "2.20.73",
- "sha256": "47a6ac9d43352146a36167af42281ef843565d58c13f1c66884f0fc23100f113",
- "firma": "LwalUUzrP4BYaLEZbfuf+3Klp+HqTsLLcWbDCcOF4fmdgEHnxqjULg/47eM2PAWtUfMjXucY/rYIZEHOubGEBQ==",
- "note": "Elenchi documenti: Seleziona tutto; Vendite al banco e Fatture: invio per e-mail del totale netto del periodo",
+ "versione": "2.20.74",
+ "sha256": "77cb8e51d172afef4ba101a073f9632e3afe506ce8b31a2c77c605028a247e01",
+ "firma": "94ujwNj3JJ2y/XrLVghGI2ogwv4cbHw4ySr2WXQ8iu3ol+LIB6/EnqqqcD53GQZ+t5LPF+RUbWalK2hSsmBWBg==",
+ "note": "Vendite al banco: Invia vendite; Fatture: Invia fatture (elenco + totale netto per e-mail, con anteprima PDF)",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.73.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.74.gdlupd"
 }
