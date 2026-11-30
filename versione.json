@@ -1,8 +1,8 @@
 {
- "versione": "2.20.83",
- "sha256": "c1e4dbc6777dd230518192185b615abd66c0aebb46f92e836f102e13ef2ace51",
- "firma": "JOK0dGhtVjxlEJ9w50xxBJywGtH6tSJ2h+5ri9T1sEs74GcNvv6+/AeQaw161oUJg+vZNPUwTyfaS9qdixpDAg==",
- "note": "Export EBITDA: elenco delle e-mail d'ordine non contate con il motivo, casella letta, ordini senza importo mostrati da completare",
+ "versione": "2.20.84",
+ "sha256": "456167515bd4ac90becb8ce6efa75cbfc7849a075ae6888c49b614b3d0aacc02",
+ "firma": "KEYuzcLDsYTTs9ItOWfO59vBwkHrG3kQPEE4op19Bqt662VAQvFeKjGAldYIS+b2lt0t/6eq4Sg8sRWLivy3DA==",
+ "note": "Scheda cliente: campo 'CODICE SDI' ben visibile",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.83.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.84.gdlupd"
 }
