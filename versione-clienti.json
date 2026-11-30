@@ -1,8 +1,8 @@
 {
- "versione": "2.20.81",
- "sha256": "61b8139ee246a521771c2c4b64a290cddb624def1d4f6ef8254c786c8676b4bb",
- "firma": "5hB89mB1KM9pimdp5jmlFXt7ek7Kyx9+bUultk5N3j8svbxLE93vi9cfB1GmQoa2OjE478Mx/yrdfYHzg+QDCQ==",
- "note": "Export EBITDA: nel titolo il nome dell'archivio",
+ "versione": "2.20.82",
+ "sha256": "dc7f512a189207e5990409afb58c19675e64c90cb33b948a496e40c51cdb0410",
+ "firma": "VEsm8VuHR5C1WgySjAqpYmK6yu8W/bFLZtFgSYhfgMP8p2+HLw29OEJGeoqq5YBw19Z16jqY07U6uLPbrUwkBg==",
+ "note": "Codice IVA 'Art.36' ben visibile negli acquisti (Arrivo merce); Export EBITDA con i ritiri da privati (Art. 36)",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.81.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.82.gdlupd"
 }
