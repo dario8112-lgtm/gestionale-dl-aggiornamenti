@@ -1,8 +1,8 @@
 {
- "versione": "2.20.91",
- "sha256": "27f4f876bf3f9307eb1d19259cd3a1d55fa8864f812a5004b3ee15fde55d21f6",
- "firma": "YGCmVatiDADxB1n1WoXzmQdkitrRhaa5JpnnYDbZXq04bCjTaAUGt6tSHkAv68UqCetTwaSj5O2NIfOBQjlFBw==",
- "note": "Righe documento: modificando la descrizione il prodotto e il suo costo d'acquisto restano collegati",
+ "versione": "2.20.92",
+ "sha256": "1ce852f4bd07e95ff5591c132e6ed64bb75bcd9b67e719b39543b3154a007fdf",
+ "firma": "SdCe0GGuTviYwSmyVKXnc4EppSGTKT651lIhuLcNRDZDnlkrKuSId3B0A/H7brN3R5CFJUiuWJdfoateMalXAw==",
+ "note": "Guadagno negli elenchi e nelle statistiche: ricariche UnoMobile al 94% del taglio come nel documento",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.91.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.92.gdlupd"
 }
