@@ -1,8 +1,8 @@
 {
- "versione": "2.20.86",
- "sha256": "7096aad284c2370b5dbc83c1897e3d85ad2cae3baa310ce862526fdae492f975",
- "firma": "+ZSfx2y1HJg7krK4iRiu6raD4vaQjJCiGHV30BY6E2vR6Lm7703vvPTxmU25NfuvSauIvQyWIfWsL2vbfXnrBg==",
- "note": "Documenti: finestra ridimensionabile e a tutto schermo (⛶); descrizione delle righe leggibile (pulsanti fornitori solo sulla riga in uso)",
+ "versione": "2.20.87",
+ "sha256": "01c088377bfccff9de69b73fc29d600d62421f4f484ca4dbd9de173166358648",
+ "firma": "8uCS49ovcLhTRFr+xFH+oB49qsYSdd3zVtVFG46DvVoJiSZLuV5gtDYP+Q0vNZnsATqzd/pfP+nQbXV1KI2CAQ==",
+ "note": "Fatture ricevute: colonna Tipo in parole (Fattura / NOTA DI CREDITO in rosso)",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.86.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.87.gdlupd"
 }
