@@ -1,8 +1,8 @@
 {
- "versione": "2.20.76",
- "sha256": "adb5d1c554d7ef5c3d647e2ca59f8205d790aa15e537fe8083a4681644fdc76d",
- "firma": "sa7Gl2M8sWhVzN+IhXR52gGujori3iil2RK2mzYN3VKxPKfcpXZIBVlGpX2IyqDjNlT3F9oXrmK/rZt0tk0QCg==",
- "note": "Fatture elettroniche ricevute: Seleziona tutto e Invia acquisti (PDF con imponibile, IVA e totale per e-mail)",
+ "versione": "2.20.77",
+ "sha256": "75fadbc078514be18f90f14f55004e08fc8c274942f25dfb7bbed940e1ec5aec",
+ "firma": "q6afHev3whRvAZvgmWF3uvSQMjP3ETNtd4wDK4M2ajWO1Jzj9VT+2cr/8qpsBmqVwucdggLZwqzs1HXSqpveBQ==",
+ "note": "Strumenti › Export EBITDA: vendite al banco e fatture nette del periodo + acquisti dalle e-mail di conferma ordine dei fornitori, in un PDF da inviare per e-mail",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.76.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.77.gdlupd"
 }
