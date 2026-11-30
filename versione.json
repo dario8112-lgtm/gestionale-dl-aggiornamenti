@@ -1,8 +1,8 @@
 {
- "versione": "2.20.85",
- "sha256": "769d1993951af573834c494ee7f661c4e8aaab337abf9ff005a3b101f37cd7ad",
- "firma": "37o1Gr/cNrGiQIDWkWAjWrDrLbC0CSMwfGKxWpifwY3rtkbDreSbIs0TpJ8dYCfIJv31t3rOzGtY3YUzeLBSAg==",
- "note": "Export EBITDA: letti gli importi delle conferme e-Pol, Foneday, PhoneClick (codifica caratteri); escluse recensioni e carrelli abbandonati",
+ "versione": "2.20.86",
+ "sha256": "7096aad284c2370b5dbc83c1897e3d85ad2cae3baa310ce862526fdae492f975",
+ "firma": "+ZSfx2y1HJg7krK4iRiu6raD4vaQjJCiGHV30BY6E2vR6Lm7703vvPTxmU25NfuvSauIvQyWIfWsL2vbfXnrBg==",
+ "note": "Documenti: finestra ridimensionabile e a tutto schermo (⛶); descrizione delle righe leggibile (pulsanti fornitori solo sulla riga in uso)",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.85.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.86.gdlupd"
 }
