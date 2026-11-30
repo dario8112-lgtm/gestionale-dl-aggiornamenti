@@ -1,8 +1,8 @@
 {
- "versione": "2.20.80",
- "sha256": "3ad079025fa66bc0ec23d5cbc670c4a2ac9b6fd3c8b43d70f05703e2e03ccd4e",
- "firma": "yGU6seA6aUj5spTPD+iYULQ6uLfDRg7TsjWF0kzt/pFzwsCKfaZXV/cqoGOwu8LrrV1KXQPsfRjdDRnS3CCcDA==",
- "note": "Export EBITDA: lettura migliorata delle conferme d'ordine (e-Pol, Foneday, Amazon, Life365…) e avviso mentre legge le e-mail",
+ "versione": "2.20.81",
+ "sha256": "61b8139ee246a521771c2c4b64a290cddb624def1d4f6ef8254c786c8676b4bb",
+ "firma": "5hB89mB1KM9pimdp5jmlFXt7ek7Kyx9+bUultk5N3j8svbxLE93vi9cfB1GmQoa2OjE478Mx/yrdfYHzg+QDCQ==",
+ "note": "Export EBITDA: nel titolo il nome dell'archivio",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.80.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.81.gdlupd"
 }
