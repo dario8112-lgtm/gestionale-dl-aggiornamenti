@@ -1,8 +1,8 @@
 {
- "versione": "2.20.88",
- "sha256": "c78a5e867dc21b3821c6694a4b59999f9f7c0bd8c41d83d8115ca4867a2dafc1",
- "firma": "MrmKpCxk5nJ2exghrqu3j35FTZW4G9RXyRWSW8Du0hYkkAO647W/CDiTosS1grv0H/Gw6NPl6Bwj+XdgE5LODg==",
- "note": "Webroot in scadenza: pulsante 📱 SMS (QR da inquadrare col cellulare del negozio) per i clienti senza WhatsApp",
+ "versione": "2.20.89",
+ "sha256": "206d5570e1f8dc212c35c38c347738805226d39ddfd7d60e5ce4ca5ea3ee6ab8",
+ "firma": "qN43Vdv7wO8xYk8bWUL3ICFmSD/MDgDRlaWukSWO4JaJ6acvNeduz+RaDiaHwA04F7STD9suGUmi/g7G5d1zBw==",
+ "note": "Export EBITDA: lettura corretta delle e-mail in più parti (e-Pol, Foneday, PhoneClick, Spedity)",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.88.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.89.gdlupd"
 }
