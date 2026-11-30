@@ -1,8 +1,8 @@
 {
- "versione": "2.20.90",
- "sha256": "52b41c5ef6345d9caf66aca3513a243d2da11586305c5d179c426a105095a9bb",
- "firma": "ndyeP+q1y7gCH7l+BrVbcaP7q2+z3/+iYWLuAL4gfCjuPFpBaKayf7Hswxwn6knfJ5d/+TkxUuNKDFs+6BfrCQ==",
- "note": "Export EBITDA: prezzi senza decimali (es. 445 €), conto deposito e-Pol escluso, vale l'ultima conferma dello stesso ordine, escluso 'Gestione ordine' PhoneClick",
+ "versione": "2.20.91",
+ "sha256": "27f4f876bf3f9307eb1d19259cd3a1d55fa8864f812a5004b3ee15fde55d21f6",
+ "firma": "YGCmVatiDADxB1n1WoXzmQdkitrRhaa5JpnnYDbZXq04bCjTaAUGt6tSHkAv68UqCetTwaSj5O2NIfOBQjlFBw==",
+ "note": "Righe documento: modificando la descrizione il prodotto e il suo costo d'acquisto restano collegati",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.90.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.91.gdlupd"
 }
