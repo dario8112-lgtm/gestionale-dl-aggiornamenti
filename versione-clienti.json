@@ -1,8 +1,8 @@
 {
- "versione": "2.20.84",
- "sha256": "456167515bd4ac90becb8ce6efa75cbfc7849a075ae6888c49b614b3d0aacc02",
- "firma": "KEYuzcLDsYTTs9ItOWfO59vBwkHrG3kQPEE4op19Bqt662VAQvFeKjGAldYIS+b2lt0t/6eq4Sg8sRWLivy3DA==",
- "note": "Scheda cliente: campo 'CODICE SDI' ben visibile",
+ "versione": "2.20.85",
+ "sha256": "769d1993951af573834c494ee7f661c4e8aaab337abf9ff005a3b101f37cd7ad",
+ "firma": "37o1Gr/cNrGiQIDWkWAjWrDrLbC0CSMwfGKxWpifwY3rtkbDreSbIs0TpJ8dYCfIJv31t3rOzGtY3YUzeLBSAg==",
+ "note": "Export EBITDA: letti gli importi delle conferme e-Pol, Foneday, PhoneClick (codifica caratteri); escluse recensioni e carrelli abbandonati",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.84.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.85.gdlupd"
 }
