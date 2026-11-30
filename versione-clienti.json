@@ -1,8 +1,8 @@
 {
- "versione": "2.20.71",
- "sha256": "891aba6071ad3b0189a2c3610d34825311b4dda688c23a06f369f930bb39ac59",
- "firma": "FyTu5oMqges+BTtETi4YAnnOrVtgHidKn+dpKEPBj1tKh1JuojL5xwl4GJ7rYifpYABo9q4DaRa+fOT5abqDBg==",
- "note": "Agenda: pulsante E-mail per mandare il PDF degli impegni del periodo (es. ore/ferie del mese)",
+ "versione": "2.20.72",
+ "sha256": "09913bde1aa0f2cbc76de12bdba0767df4e8ee7acc1dc92468d53e25c34ec88f",
+ "firma": "9dSufb1Y19RogYFxAmE9AdmKJR+xoGLqvM2EeQENLGeniS1XbOx8EUFfbiIFpfCowke2W+bLF+vn29Z79b/mBQ==",
+ "note": "Agenda › E-mail: anteprima del PDF e indirizzo ricordato appena scritto",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.71.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.72.gdlupd"
 }
