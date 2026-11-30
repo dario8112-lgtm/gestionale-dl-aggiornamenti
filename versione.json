@@ -1,8 +1,8 @@
 {
- "versione": "2.20.74",
- "sha256": "77cb8e51d172afef4ba101a073f9632e3afe506ce8b31a2c77c605028a247e01",
- "firma": "94ujwNj3JJ2y/XrLVghGI2ogwv4cbHw4ySr2WXQ8iu3ol+LIB6/EnqqqcD53GQZ+t5LPF+RUbWalK2hSsmBWBg==",
- "note": "Vendite al banco: Invia vendite; Fatture: Invia fatture (elenco + totale netto per e-mail, con anteprima PDF)",
+ "versione": "2.20.75",
+ "sha256": "1bc467e9a8ea4b9b9ed7ec28e66c0b51bc9206ef3927c1a43746180fc6632dc7",
+ "firma": "+rrFYBHdnW7GkRoB0n45LxJofCCNxjSK2Ihh2Z1vaTmPL49JK+yZeeYEJIJ93gEHs08vWdzykYlNILUr7sU0CQ==",
+ "note": "Corretto: Seleziona tutto e Invia vendite/fatture ora funzionano; ripristinate stampa ed etichette dall'elenco prodotti",
  "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.74.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.75.gdlupd"
 }
