@@ -1,8 +1,8 @@
 {
- "versione": "2.20.70",
- "sha256": "ebd109be76bff35a95b0ae36f7b95953f318bcc34d11e2155e565743530bc4a0",
- "firma": "DsdbZNMwMWPnxRqvtWqa5mDt4ZmIANtgOj268Gh4M9s+CsWnFyUphJMAg40Uk0BUiyEEmmG+pKspctFN2Mn4BA==",
- "note": "Pagamento anche per le autofatture (/RC), una o più insieme",
- "data": "2026-11-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.70.gdlupd"
+ "versione": "2.20.71",
+ "sha256": "891aba6071ad3b0189a2c3610d34825311b4dda688c23a06f369f930bb39ac59",
+ "firma": "FyTu5oMqges+BTtETi4YAnnOrVtgHidKn+dpKEPBj1tKh1JuojL5xwl4GJ7rYifpYABo9q4DaRa+fOT5abqDBg==",
+ "note": "Agenda: pulsante E-mail per mandare il PDF degli impegni del periodo (es. ore/ferie del mese)",
+ "data": "2026-11-30",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.71.gdlupd"
 }
