@@ -1,8 +1,8 @@
 {
- "versione": "2.20.93",
- "sha256": "76161b96170064e8c5ecc5e8e2cfc924b5bd5fd125ff1e5a3cea1f3d39ee26f2",
- "firma": "ELjp2bLPUBNeDYx0eRykqqA7fKI0tamIE1kAnQdlUudAKUIhr7B4aRJfiLtnfU1W3C8SERL97NHUraeJGNVmCw==",
- "note": "Export EBITDA: esclusi gli avvisi 'preso in carico' (Life365, Spedity); per lo stesso ordine vale l'ultima conferma con gli importi",
+ "versione": "2.20.94",
+ "sha256": "d9de7558c01858f260753aee9f9003d2df68f08bc804975345141781b1344a5e",
+ "firma": "k92zsTjU0KECgW84SaCCi+fjVVqDemIA/XOBWmmv6uRaEYT0MRswlNIETWy74MqGlCgfB6il4OT3DVAjOArXCg==",
+ "note": "Export EBITDA: confronto con le fatture arrivate dallo SDI (abbina quelle degli ordini e-mail, aggiunge quelle senza e-mail)",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.93.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.94.gdlupd"
 }
