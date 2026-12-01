@@ -1,8 +1,8 @@
 {
- "versione": "2.21.3",
- "sha256": "59f710d55b3fe73f5f82c0f707a103e2c5fea1ce79941b8373c2ac9ea67ab28b",
- "firma": "/EsHR908Lb6wJHXGselD6JZHZFOmQYvjWaE4JjI9sFREIBw9igCnljNJxnFZaX4Cnl03o/gtXt8VFt3QUY8wCw==",
- "note": "Avvisi spostati in basso a sinistra, non coprono più i pulsanti",
+ "versione": "2.21.4",
+ "sha256": "6ec93024c5c000182b678ba82b63618effcd92895c7457ed0a0669640ec71a55",
+ "firma": "1FTHm+4ezBI68MOQ+TOgY+y2Obbm9qEn9TNGKvs8fLLYIK8riE9HQ6eDWNwpHtHoCpUL2vs0bgbWBjpR0WiNCw==",
+ "note": "Fatture ricevute: '↩ Togli dal DDT' per le fatture messe nel DDT sbagliato; DDT a MOUSE: spunta 'DDT nuovo'",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.4.gdlupd"
 }
