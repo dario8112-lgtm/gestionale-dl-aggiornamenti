@@ -1,8 +1,8 @@
 {
- "versione": "2.21.5",
- "sha256": "e196fa291e686d85f261f431c5a30705159dde0b8fc96d95f38d77b57b61fcc3",
- "firma": "13jHoD81+fsD2keixu1EVLfZRHXPmtbOjbEifzjOEUO9r0cX8eOQggjckxK1JokpvVGlDacao86ikOae1m3wAw==",
- "note": "Ordini clienti: nuovi stati '12 Chiamato' e '13 Avvisato'; tendina dello stato con sfondo bianco",
+ "versione": "2.21.6",
+ "sha256": "3647035bda8fda9b31784ea45b71fa5dfda9514972a31517b19363918cbc1d1b",
+ "firma": "81AIm8psYhhORfLLsTx9gOzil18c4FziQq5enPtGFGif9jUb9093WZhcq7u3KHkoT0a2l5dz7cX2ryrVcb1yAQ==",
+ "note": "Ordini clienti: nuovo stato '14 Da fatturare'",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.6.gdlupd"
 }
