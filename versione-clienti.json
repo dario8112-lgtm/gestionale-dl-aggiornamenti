@@ -1,8 +1,8 @@
 {
- "versione": "2.22.2",
- "sha256": "abfc4ce4c2b355ef51dd8562d99b42d52008cfa7454691dfe78f5f94ebf680b4",
- "firma": "hqG1AGl4/pE9KNIQ1lLUggqrHGQuuSyxlou9FTXlHMUjz+kmNKJJJPTTf6vc1tz/vSophyioaWnzhm6UXl8zBA==",
- "note": "Export EBITDA (DL SAS): esclusa la merce per Felino, Noceto e Traversetolo",
+ "versione": "2.22.3",
+ "sha256": "2672f16dedaac5a9fdee96814be6cfac6539d29b468aa885684bd774fc168fc5",
+ "firma": "DhX9VPCAldNKm/kOh0iqgmIWBxMwU3NnhV7dTaXaK2lwoWZd0FoMg0xJazL4+GtldlQEKleOker3LY57Yt7aDw==",
+ "note": "Export EBITDA: il filtro solo Langhirano vale nell'archivio MOUSE SRL",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.3.gdlupd"
 }
