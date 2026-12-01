@@ -1,8 +1,8 @@
 {
- "versione": "2.22.0",
- "sha256": "2d7fc564f16eb4e84a583d7a087fe9d9214ffa0f40491c6b5ca9de5792e1dbca",
- "firma": "hS21bFw7X+Rbc0fUymLV7TOfiZfLU/7UxfFv23bkHrJGrV5yMiPyTIU3owVleaNlDZCgLqLbldEHcPs5GbpfDg==",
- "note": "Ordini + SDI → DDT: riconosce gli ordini senza numero (es. Amazon Business) già messi nei DDT",
+ "versione": "2.22.1",
+ "sha256": "74d3f8245caaf53bac17c1388a6d1eb78812437e53e69a93de1c37f64ef86473",
+ "firma": "d0xpvCnBKRaR0O+lPT8FXdf+za9kUelFdxFfs8Kiujx+CBkTD225463PEisIdMp3LPo/5ZK/anqxxb5UZTYPDw==",
+ "note": "Ordini Amazon Business: numero d'ordine e prodotti presi dalla mail di approvazione",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.1.gdlupd"
 }
