@@ -1,8 +1,8 @@
 {
- "versione": "2.20.94",
- "sha256": "d9de7558c01858f260753aee9f9003d2df68f08bc804975345141781b1344a5e",
- "firma": "k92zsTjU0KECgW84SaCCi+fjVVqDemIA/XOBWmmv6uRaEYT0MRswlNIETWy74MqGlCgfB6il4OT3DVAjOArXCg==",
- "note": "Export EBITDA: confronto con le fatture arrivate dallo SDI (abbina quelle degli ordini e-mail, aggiunge quelle senza e-mail)",
+ "versione": "2.20.95",
+ "sha256": "49c838bc85751bd20fb0827c48e1d830c69bad24acee6f1087d263f29b3e5a93",
+ "firma": "fKX2xekeo9Nezdg1m5pKLNLRESoP5gR/tnZHyyfGj6Hdxp23Hr79xku7ZRQCdMSOd8ZagJ8JivOaHyfnp8fWDg==",
+ "note": "Export EBITDA: esclusi solleciti, 'problemi con il tuo ordine', promozioni, eBay/Bitdefender/Imballaggi 2000; pulsante 🚫 per escludere per sempre un mittente",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.94.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.95.gdlupd"
 }
