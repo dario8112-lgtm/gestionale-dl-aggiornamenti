@@ -1,8 +1,8 @@
 {
- "versione": "2.21.7",
- "sha256": "57de2fa7e703812d855c0ad5f60bd600acaa7e1c9b514ba2bcb212df02c37f31",
- "firma": "qingiclGVvuoeZjFKDdJo9VVQbKo3i6Y1F1XsrmtNKTDCJPtMZdoJebk/3XcwOwn13ZdfoXXiS+qtkiMvTUEDw==",
- "note": "DDT (solo DL SAS): '📧 Ordini + SDI → DDT' prepara i DDT a MOUSE SRL dagli ordini della posta confrontati con le fatture SDI",
+ "versione": "2.21.8",
+ "sha256": "60e7c51d818371b9f00bb0b7befb05d9bcd37c84d49cccd5d8856f34958a8364",
+ "firma": "LCmk+W60fb1lrRUAMjrcGJjGh0SNj3nyrz1HNydMZY2dZpO7Wao8GsqbMzdOhEyKd+tzhufxJT8Vs6Yuc6EQDQ==",
+ "note": "DDT a MOUSE dagli ordini della posta: righe con IVA 22% corretta (prima aliquota 0, il prezzo non cambiava con Prezzi IVA inclusa)",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.8.gdlupd"
 }
