@@ -1,8 +1,8 @@
 {
- "versione": "2.20.96",
- "sha256": "27b838c1cf2f29a8814a35fd129c86f9d4d601f4c6bc64c16335d6203fb53ecc",
- "firma": "mOH5sRJTE61ZhiRuqqL+LIGklOHpuem2Mnp5V1PM0x9RpCcnhdwBegBFDIqqyu1paciAL+c+xrHd3KmiwMdDDw==",
- "note": "Export EBITDA: eBay, Bitdefender e Imballaggi 2000 non più esclusi a priori (si scartano solo le loro pubblicità)",
+ "versione": "2.20.97",
+ "sha256": "abb0f561685d39cea2c639baf38d674b0d1333ea9b77739ecd65c00994c7f1de",
+ "firma": "dP77blzE4DNgMEd++F/2HCVux09DQK1NmGqTf9Vv1XfEbJwdWJoRwKqRdcC6aYYKDcK6tU9qD7dEEH25GAtQAA==",
+ "note": "Export EBITDA: finestra ridimensionabile e a tutto schermo, tabella più leggibile, escluse le mail 'fatture di …'",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.96.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.97.gdlupd"
 }
