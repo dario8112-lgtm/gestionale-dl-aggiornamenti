@@ -1,8 +1,8 @@
 {
- "versione": "2.21.0",
- "sha256": "278d9b5f0006e5d7da7b0a6d0f28541e8321375626bc732c77795f010b88f354",
- "firma": "bqHo28PmtKvOnPmpqs59qM5oXjEhl8Cg2nLhLathTN9KFdMO93mnuFlGL4QMs9SC3brwGcLAcZ2QDvx83Vf0CQ==",
- "note": "Export EBITDA: controllo dei possibili doppioni (mail e fattura SDI dello stesso acquisto) evidenziati in giallo",
+ "versione": "2.21.1",
+ "sha256": "a032ee3e71a21893d959e8978efdd1144f5cf766a942b2c4ee3598828f8dbd4b",
+ "firma": "QImi8OYPMkLezxUI+hYTELrjS2BdA+Xt4lui2Swk/U7MgEbwcyzzRD1atB5TJbqd7CwJuFGW/UgwF3oXSMrYCA==",
+ "note": "Export EBITDA: pulsante '✔ È giusta' sulle righe da controllare (toglie l'evidenziato e resta ricordato)",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.1.gdlupd"
 }
