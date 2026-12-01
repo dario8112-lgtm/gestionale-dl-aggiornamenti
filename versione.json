@@ -1,8 +1,8 @@
 {
- "versione": "2.20.92",
- "sha256": "1ce852f4bd07e95ff5591c132e6ed64bb75bcd9b67e719b39543b3154a007fdf",
- "firma": "SdCe0GGuTviYwSmyVKXnc4EppSGTKT651lIhuLcNRDZDnlkrKuSId3B0A/H7brN3R5CFJUiuWJdfoateMalXAw==",
- "note": "Guadagno negli elenchi e nelle statistiche: ricariche UnoMobile al 94% del taglio come nel documento",
- "data": "2026-11-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.92.gdlupd"
+ "versione": "2.20.93",
+ "sha256": "76161b96170064e8c5ecc5e8e2cfc924b5bd5fd125ff1e5a3cea1f3d39ee26f2",
+ "firma": "ELjp2bLPUBNeDYx0eRykqqA7fKI0tamIE1kAnQdlUudAKUIhr7B4aRJfiLtnfU1W3C8SERL97NHUraeJGNVmCw==",
+ "note": "Export EBITDA: esclusi gli avvisi 'preso in carico' (Life365, Spedity); per lo stesso ordine vale l'ultima conferma con gli importi",
+ "data": "2026-12-01",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.93.gdlupd"
 }
