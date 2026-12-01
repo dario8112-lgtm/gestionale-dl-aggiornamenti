@@ -1,8 +1,8 @@
 {
- "versione": "2.21.1",
- "sha256": "a032ee3e71a21893d959e8978efdd1144f5cf766a942b2c4ee3598828f8dbd4b",
- "firma": "QImi8OYPMkLezxUI+hYTELrjS2BdA+Xt4lui2Swk/U7MgEbwcyzzRD1atB5TJbqd7CwJuFGW/UgwF3oXSMrYCA==",
- "note": "Export EBITDA: pulsante '✔ È giusta' sulle righe da controllare (toglie l'evidenziato e resta ricordato)",
+ "versione": "2.21.2",
+ "sha256": "1fbacde1ea1dc85897c18a4a9ab457edf84a34f1690689786454de11e866e0bb",
+ "firma": "GN9Ghbe4bVWf3C0SI/j/m12/lLcG7Jvl94pO8wD3HiDvqFRFZsLDjkU2RBlvPsx7NwEA1Bk94oH43Dztpvl6Cg==",
+ "note": "Export EBITDA: abbinamento automatico molto più completo (più fatture per un ordine, importi un po' diversi) e solo i casi davvero dubbi da controllare",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.2.gdlupd"
 }
