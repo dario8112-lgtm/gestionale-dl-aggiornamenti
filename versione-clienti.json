@@ -1,8 +1,8 @@
 {
- "versione": "2.21.6",
- "sha256": "3647035bda8fda9b31784ea45b71fa5dfda9514972a31517b19363918cbc1d1b",
- "firma": "81AIm8psYhhORfLLsTx9gOzil18c4FziQq5enPtGFGif9jUb9093WZhcq7u3KHkoT0a2l5dz7cX2ryrVcb1yAQ==",
- "note": "Ordini clienti: nuovo stato '14 Da fatturare'",
+ "versione": "2.21.7",
+ "sha256": "57de2fa7e703812d855c0ad5f60bd600acaa7e1c9b514ba2bcb212df02c37f31",
+ "firma": "qingiclGVvuoeZjFKDdJo9VVQbKo3i6Y1F1XsrmtNKTDCJPtMZdoJebk/3XcwOwn13ZdfoXXiS+qtkiMvTUEDw==",
+ "note": "DDT (solo DL SAS): '📧 Ordini + SDI → DDT' prepara i DDT a MOUSE SRL dagli ordini della posta confrontati con le fatture SDI",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.7.gdlupd"
 }
