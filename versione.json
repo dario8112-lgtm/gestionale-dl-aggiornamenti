@@ -1,8 +1,8 @@
 {
- "versione": "2.20.97",
- "sha256": "abb0f561685d39cea2c639baf38d674b0d1333ea9b77739ecd65c00994c7f1de",
- "firma": "dP77blzE4DNgMEd++F/2HCVux09DQK1NmGqTf9Vv1XfEbJwdWJoRwKqRdcC6aYYKDcK6tU9qD7dEEH25GAtQAA==",
- "note": "Export EBITDA: finestra ridimensionabile e a tutto schermo, tabella più leggibile, escluse le mail 'fatture di …'",
+ "versione": "2.20.98",
+ "sha256": "6ca4e360bf03fba195c275c14668f861cb9a078fb7fe02c104dce0970629a10c",
+ "firma": "gedwC848R86iNeyNkitcBzbKm+1xHe0PHUKxoKphcR7ognN2RAbhCK1vUTOptUSpYJ+tVAsmvVKjWGDstyQzCQ==",
+ "note": "Export EBITDA: clic per aprire la mail o la fattura SDI; letti gli importi PhoneClick; abbinamento anche per P.IVA; escluse le ricevute di pagamento",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.97.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.98.gdlupd"
 }
