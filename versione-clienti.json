@@ -1,8 +1,8 @@
 {
- "versione": "2.20.98",
- "sha256": "6ca4e360bf03fba195c275c14668f861cb9a078fb7fe02c104dce0970629a10c",
- "firma": "gedwC848R86iNeyNkitcBzbKm+1xHe0PHUKxoKphcR7ognN2RAbhCK1vUTOptUSpYJ+tVAsmvVKjWGDstyQzCQ==",
- "note": "Export EBITDA: clic per aprire la mail o la fattura SDI; letti gli importi PhoneClick; abbinamento anche per P.IVA; escluse le ricevute di pagamento",
+ "versione": "2.20.99",
+ "sha256": "9d0922130afb9f69be5167c11475a7a6b26d16c1db2f48dd72b24c57cb0c55f8",
+ "firma": "wgPobhxb8xBSAhywpED/40n1RQQVZrJjNMCEW6NjZs2tTl54t7KLLpSr8fkHcbhx5C2W3AvxUGT0ioJa7bc/Bw==",
+ "note": "Export EBITDA: pulsante 'Aggiungi fattura' (a mano o da file XML/P7M/PDF)",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.98.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.20.99.gdlupd"
 }
