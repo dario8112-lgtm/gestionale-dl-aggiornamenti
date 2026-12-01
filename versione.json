@@ -1,8 +1,8 @@
 {
- "versione": "2.21.8",
- "sha256": "60e7c51d818371b9f00bb0b7befb05d9bcd37c84d49cccd5d8856f34958a8364",
- "firma": "LCmk+W60fb1lrRUAMjrcGJjGh0SNj3nyrz1HNydMZY2dZpO7Wao8GsqbMzdOhEyKd+tzhufxJT8Vs6Yuc6EQDQ==",
- "note": "DDT a MOUSE dagli ordini della posta: righe con IVA 22% corretta (prima aliquota 0, il prezzo non cambiava con Prezzi IVA inclusa)",
+ "versione": "2.21.9",
+ "sha256": "c150f86024cdd26c949986725783917fe2080e336edd28a380e5cef24d407a2a",
+ "firma": "Bg8CW7dT6Wp8d5HeiY2Cwr/+Ug0arqM9Szp98D/EzVTIIX8xb6A2k14/iGHFRjTnWPyaSNOjguSFubd+P0wHAQ==",
+ "note": "DDT a MOUSE: corretti i prezzi delle righe dalla posta salvati come IVA inclusa",
  "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.8.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.21.9.gdlupd"
 }
