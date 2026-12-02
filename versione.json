@@ -1,8 +1,8 @@
 {
- "versione": "2.22.3",
- "sha256": "2672f16dedaac5a9fdee96814be6cfac6539d29b468aa885684bd774fc168fc5",
- "firma": "DhX9VPCAldNKm/kOh0iqgmIWBxMwU3NnhV7dTaXaK2lwoWZd0FoMg0xJazL4+GtldlQEKleOker3LY57Yt7aDw==",
- "note": "Export EBITDA: il filtro solo Langhirano vale nell'archivio MOUSE SRL",
- "data": "2026-12-01",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.3.gdlupd"
+ "versione": "2.22.4",
+ "sha256": "755c486d55f83e7f33a81f0b5e270fdbfb7bcb1791df3c0781859aa6297edcb5",
+ "firma": "pIHQiYqDq1W3h+tcftjYUbPh6aNPFGgdnMQq7PCG/TvvdVEu3KNId0lXjnL4UNUl4NkVFg6AA6+JbQDcUX3aCA==",
+ "note": "Vendite al banco: guadagno delle ricariche calcolato al 94% del taglio",
+ "data": "2026-12-02",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.4.gdlupd"
 }
