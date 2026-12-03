@@ -1,8 +1,8 @@
 {
- "versione": "2.22.4",
- "sha256": "755c486d55f83e7f33a81f0b5e270fdbfb7bcb1791df3c0781859aa6297edcb5",
- "firma": "pIHQiYqDq1W3h+tcftjYUbPh6aNPFGgdnMQq7PCG/TvvdVEu3KNId0lXjnL4UNUl4NkVFg6AA6+JbQDcUX3aCA==",
- "note": "Vendite al banco: guadagno delle ricariche calcolato al 94% del taglio",
- "data": "2026-12-02",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.4.gdlupd"
+ "versione": "2.22.5",
+ "sha256": "0d75ab803fabdb5abf002a100b9124659c4e9181211e229a32dec9a610dfcb49",
+ "firma": "01P7ZTWm0hAWhRXPbJ4h2lnu2rIs9gvL6TOs+f7p7PLkjhZHulgr8q1FYZ7/dfnPrcao+NIkmlFRIMRAYz14AA==",
+ "note": "SMS rinnovo Webroot: IBAN e dati per il bonifico",
+ "data": "2026-12-03",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.5.gdlupd"
 }
