@@ -1,8 +1,8 @@
 {
- "versione": "2.22.5",
- "sha256": "0d75ab803fabdb5abf002a100b9124659c4e9181211e229a32dec9a610dfcb49",
- "firma": "01P7ZTWm0hAWhRXPbJ4h2lnu2rIs9gvL6TOs+f7p7PLkjhZHulgr8q1FYZ7/dfnPrcao+NIkmlFRIMRAYz14AA==",
- "note": "SMS rinnovo Webroot: IBAN e dati per il bonifico",
+ "versione": "2.22.6",
+ "sha256": "ebb71924ee33f7c774c50368031b9ff93840a5368eede0578a4dfc64d10446bc",
+ "firma": "+DaptkW+y+fFhrHUikWt1nVHK0hbpa8C6HJkyKWRDPZEANVlcCLArJoC3l0GrF+ImAO/IKQtAjVEqzOeSbA4CQ==",
+ "note": "Affari di Famiglia: Strumenti › Carico resi Amazon 18/11",
  "data": "2026-12-03",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.6.gdlupd"
 }
