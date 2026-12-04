@@ -1,8 +1,8 @@
 {
- "versione": "2.22.9",
- "sha256": "2f935c07217645a3555c56e6dcfa26d7c4117cb6492bb88031eeddf631fffd51",
- "firma": "hrw/5Tuea1JjsrhZQxWZOjNFXfVCFth6E5IrAvLDTJmOxP7jCYqSeO106sWKJBCOCa3QpJ+EPHVH+Z1kMGBRCQ==",
- "note": "Scadenza calcolata in automatico dal tipo di pagamento (es. 30 gg F.M.)",
+ "versione": "2.23.0",
+ "sha256": "09b3624f721be97154a01a9db9ae98d453c607890161136577db9a69ecc2b94d",
+ "firma": "FHTbq0/ckUX25H5WLyMJ8FWoHdGyK0NjfeuMO+eplaQqSX49Bl0co+EQdFNlmLac9ZUkj8kcJA0oMVnlj9+7Bg==",
+ "note": "Cassaforte Chrome: avviso se l'estensione va ricaricata",
  "data": "2026-12-04",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.0.gdlupd"
 }
