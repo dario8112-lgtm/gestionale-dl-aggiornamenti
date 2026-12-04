@@ -1,8 +1,8 @@
 {
- "versione": "2.22.8",
- "sha256": "b2a4367ec2508fda7e077ddb38c68a687c0f606780d863c6d954d2f710b29d8f",
- "firma": "L/Uu7dD2juTAhZYbof+ln8JRySaB6rA1lKxZUMpfi31lUwXqGHXOsuuqH9eD4GiMCYsJbKpFFGku1esv/af3BQ==",
- "note": "Cassaforte: si sblocca direttamente dall'estensione Chrome",
- "data": "2026-12-03",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.8.gdlupd"
+ "versione": "2.22.9",
+ "sha256": "2f935c07217645a3555c56e6dcfa26d7c4117cb6492bb88031eeddf631fffd51",
+ "firma": "hrw/5Tuea1JjsrhZQxWZOjNFXfVCFth6E5IrAvLDTJmOxP7jCYqSeO106sWKJBCOCa3QpJ+EPHVH+Z1kMGBRCQ==",
+ "note": "Scadenza calcolata in automatico dal tipo di pagamento (es. 30 gg F.M.)",
+ "data": "2026-12-04",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.22.9.gdlupd"
 }
