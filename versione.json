@@ -1,8 +1,8 @@
 {
- "versione": "2.23.1",
- "sha256": "3d076f2e0cbad287fdd0fc6eaef1178af6f72783b186f8f717c8db06ed4411cd",
- "firma": "FJeIXakVL3FjeZbyX+bIHP/ZazPXGVCXobg1vbQ3jwnWnMNvf+b6QVUSKkC4uJtwNaePzO4JwV8ufqFXGBikBg==",
- "note": "Includi doc.: trova i documenti del cliente anche se segnati evasi o senza 'Seguirà doc.'",
+ "versione": "2.23.2",
+ "sha256": "0949edec756040f62db95ae64b64f7f4420fef8eca30f0036372b309b9f3ea4b",
+ "firma": "Z415ijD9ja8qrstih3UNlUe8WXZJDrUaiKoCfO8Spnr+V4e67citmMBALXJQUmpGAdcS58J7tKOp5E0KucE+AA==",
+ "note": "Righe di riferimento e note: codice IVA e natura vuoti",
  "data": "2026-12-05",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.2.gdlupd"
 }
