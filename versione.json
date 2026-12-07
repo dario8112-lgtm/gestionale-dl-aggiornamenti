@@ -1,8 +1,8 @@
 {
- "versione": "2.23.3",
- "sha256": "e79103f435ed6e17488dcab324892c7d4df3a238d8d263731fb2007d382f4980",
- "firma": "CcP4xlTxqwAU9ZNDYXQj3BmaOKKypBVaAYl6SwEdiopmfwJz0XZKYzqQ10r+2CzcL3viB2TZd+0p/v2eBP4hCw==",
- "note": "Stampa documenti: linea sottile tra le voci; righe di riferimento senza IVA",
- "data": "2026-12-05",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.3.gdlupd"
+ "versione": "2.23.4",
+ "sha256": "3d3ff959a732dd7089e6c88a794d5548f7b6aadd6292cf83306aae4e70f7bc99",
+ "firma": "SD11cN0doW+eGZrn3bWmcf6kj4JuW+aTZTSc2zjyUyanTSVuw0QEwWdIDYLM1oXCtBn0bQChgSnnxT4VZKAaBw==",
+ "note": "Fatture SDI -> DDT: usa le fatture selezionate, anche se segnate no DDT",
+ "data": "2026-12-07",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.4.gdlupd"
 }
