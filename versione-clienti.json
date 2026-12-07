@@ -1,8 +1,8 @@
 {
- "versione": "2.23.4",
- "sha256": "3d3ff959a732dd7089e6c88a794d5548f7b6aadd6292cf83306aae4e70f7bc99",
- "firma": "SD11cN0doW+eGZrn3bWmcf6kj4JuW+aTZTSc2zjyUyanTSVuw0QEwWdIDYLM1oXCtBn0bQChgSnnxT4VZKAaBw==",
- "note": "Fatture SDI -> DDT: usa le fatture selezionate, anche se segnate no DDT",
+ "versione": "2.23.5",
+ "sha256": "a9374a56c8c33ea462558df70edfa7db486c9265dc9a22ec1acdfaf23a63cff5",
+ "firma": "5u4MURQMMsqg4rGTjXEczZeNQ6jjJcBHwCH5YKi4UQj4fICLGaQvAceDRo6SixI22w7txhi8OR8/q2ItXZPZBg==",
+ "note": "Fatture ricevute: totale netto e documento delle fatture selezionate",
  "data": "2026-12-07",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.5.gdlupd"
 }
