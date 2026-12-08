@@ -1,8 +1,8 @@
 {
- "versione": "2.23.5",
- "sha256": "a9374a56c8c33ea462558df70edfa7db486c9265dc9a22ec1acdfaf23a63cff5",
- "firma": "5u4MURQMMsqg4rGTjXEczZeNQ6jjJcBHwCH5YKi4UQj4fICLGaQvAceDRo6SixI22w7txhi8OR8/q2ItXZPZBg==",
- "note": "Fatture ricevute: totale netto e documento delle fatture selezionate",
- "data": "2026-12-07",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.5.gdlupd"
+ "versione": "2.23.6",
+ "sha256": "d01a7009bb644293c4461ea8b567ef2ba49bb0e8d9776485083e373e6e7b04f5",
+ "firma": "tVUNTEXvMoK14LLX/hnGQyUAoCjCCuHCtaxTy78R0aluJ84Sz67q9WAvfiDCrzJ2dmM+U5Y9eCQRfT2aEczcCw==",
+ "note": "Fattura elettronica: PEC scritta nel Codice SDI spostata in PECDestinatario",
+ "data": "2026-12-08",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.6.gdlupd"
 }
