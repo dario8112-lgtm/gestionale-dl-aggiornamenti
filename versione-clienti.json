@@ -1,8 +1,8 @@
 {
- "versione": "2.23.7",
- "sha256": "e5bd06266691e56d3fce65968ab4d6b6816407935e14ca0a61b436b2017548a6",
- "firma": "3Fzl8H8ln3HfMGURawpPT05vEp0ZgucNM9m7kWSIuwvs+B9+7n0NzygDsy9NfhPUnoISHjzbelti/8hpi0EzDg==",
- "note": "Lettura posta: server IMAP Aruba corretto e messaggio di errore piu' chiaro",
+ "versione": "2.23.8",
+ "sha256": "a197ce3c4f47852888fde482ee32056530c5b0844a59010f2c7de1ae2ef1bd3e",
+ "firma": "Eidx/XFyXApRzIEiYJa2uVdjpSTy6YCPvmjlPDfVGZjWCfsnVu1gJLIAHitjy+r2MfwKYvYHnc/TKqNNNv31Cw==",
+ "note": "Postazioni: il PC principale risponde anche quando il gestionale gira come servizio",
  "data": "2026-12-09",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.8.gdlupd"
 }
