@@ -1,8 +1,8 @@
 {
- "versione": "2.24.2",
- "sha256": "f5d8e8cd026df0bd37dd359977ea8383deb75aab62ef20dd556e9cbb4571744c",
- "firma": "OEsFrkfEr6NP1iK+raXnSvQs9bs92cF/I4K9CcMavq2/ocqrMZU0JxaHGxA641EGSHZjXoAj21/l4fH2aQkTDw==",
- "note": "Ordini dalla posta: legge anche Amazon 'Verifica del pagamento richiesta' e 'Ordinati:'",
+ "versione": "2.24.3",
+ "sha256": "8b60525c420835b6c97c342c084afb281107ab0ed37a518536ffbfc8497756a4",
+ "firma": "Zt5APDa/YbETA9A+5Wy7ZCYRO/8fVrSwQGo5hMuXX8p1cU/vHEEVqXrffnKoJfmVShMkW4eZ5QjXsAweofvQDg==",
+ "note": "Preventivi: icone dei fornitori (Amazon…) nella descrizione come negli ordini",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.3.gdlupd"
 }
