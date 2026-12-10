@@ -1,8 +1,8 @@
 {
- "versione": "2.24.3",
- "sha256": "8b60525c420835b6c97c342c084afb281107ab0ed37a518536ffbfc8497756a4",
- "firma": "Zt5APDa/YbETA9A+5Wy7ZCYRO/8fVrSwQGo5hMuXX8p1cU/vHEEVqXrffnKoJfmVShMkW4eZ5QjXsAweofvQDg==",
- "note": "Preventivi: icone dei fornitori (Amazon…) nella descrizione come negli ordini",
+ "versione": "2.25.0",
+ "sha256": "afd6bbb377e761e8e1ea757e62b9b6fda8dfb2bedc73a8d56309a60fc83abcef",
+ "firma": "rDGRxVB3EArZRdBylw0VPm07NypQ6er3vtfh5gr+grhhInO8jIZ7Z6Uv9+5au0XOv+I+ARsgS0p0H69XM7lBAg==",
+ "note": "Preventivi e ordini: Configuratore PC con componenti Amazon nel budget e margine nei prezzi",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.0.gdlupd"
 }
