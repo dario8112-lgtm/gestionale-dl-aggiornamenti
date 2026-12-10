@@ -1,8 +1,8 @@
 {
- "versione": "2.24.1",
- "sha256": "2e58d199c1380eade703b1d212b1d8ebe53b9ac4aae62b24df458c3ba34a6935",
- "firma": "xg0ZM/G2H6xvXfGbv7d3eUFyk1Gzx+wA6NkMCHq6kWmys1Wa5B840RTMUShAJQXBez6aoeqmRXuft6lQt3iFDA==",
- "note": "Ordini Amazon dalla posta: nome del prodotto e prezzo corretti",
+ "versione": "2.24.2",
+ "sha256": "f5d8e8cd026df0bd37dd359977ea8383deb75aab62ef20dd556e9cbb4571744c",
+ "firma": "OEsFrkfEr6NP1iK+raXnSvQs9bs92cF/I4K9CcMavq2/ocqrMZU0JxaHGxA641EGSHZjXoAj21/l4fH2aQkTDw==",
+ "note": "Ordini dalla posta: legge anche Amazon 'Verifica del pagamento richiesta' e 'Ordinati:'",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.2.gdlupd"
 }
