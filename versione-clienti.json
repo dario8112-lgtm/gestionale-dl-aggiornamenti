@@ -1,8 +1,8 @@
 {
- "versione": "2.23.8",
- "sha256": "a197ce3c4f47852888fde482ee32056530c5b0844a59010f2c7de1ae2ef1bd3e",
- "firma": "Eidx/XFyXApRzIEiYJa2uVdjpSTy6YCPvmjlPDfVGZjWCfsnVu1gJLIAHitjy+r2MfwKYvYHnc/TKqNNNv31Cw==",
- "note": "Postazioni: il PC principale risponde anche quando il gestionale gira come servizio",
- "data": "2026-12-09",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.8.gdlupd"
+ "versione": "2.23.9",
+ "sha256": "1f5b3d8352fd9ab30fb2602d43d3d6ecd2a78944fa9364ef0e27505f70374836",
+ "firma": "uEy3yDvRl5mZInSuw7oQz6sq8+6SxPfUfsGj9DKMN3mGWwEXE9OWqPkSI2dxn7FC7a7oET7y/L6EOZYJVnwSDg==",
+ "note": "Ordini dalla posta: tabelle Runner, niente pubblicita' eBay, data di ricezione",
+ "data": "2026-12-10",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.9.gdlupd"
 }
