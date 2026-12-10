@@ -1,8 +1,8 @@
 {
- "versione": "2.25.1",
- "sha256": "026650740590d047dad6982175db090b52519970e4e6c6ee7347444ca69b8af1",
- "firma": "dpe1zW1EAUk211XBJHR4APEObzCvmC490O0clbp9FDXC6Vr42xHZFbkjtkwnG8h0nNFlNflgfx/akSPWTGcyDg==",
- "note": "Configuratore PC: trova anche case e schede madri 'PC Gaming'",
+ "versione": "2.25.2",
+ "sha256": "560692eb21686998db5a31eba845e265ce1be7cb8acb8561b82f0cb4bdd7eaee",
+ "firma": "sD0pQZmJnph4Dgk/V1JvYTN2FFvBM01WiGtakRZiwDy+pzyb1iD6uWVTxxeAk/yhoPUgjaDx00S9dpX95qmKCw==",
+ "note": "Opzioni: attivazione di fornitori e Amazon per i clienti con codice",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.2.gdlupd"
 }
