@@ -1,8 +1,8 @@
 {
- "versione": "2.24.0",
- "sha256": "fe7fc690931a212a018cca1367f552c0a67d8499be2209e847da2524ea18bc61",
- "firma": "xi7Gc7mTZip9qxUy+OfwETSp5X+3h6VaFZr/YTFV8DVFZhQpc0pKLYDf94SP2pgqqR3kDNuh9LpK75aY2NwzAg==",
- "note": "Ordini dalla posta: righe in reverse charge nel DDT con R17c/R17b",
+ "versione": "2.24.1",
+ "sha256": "2e58d199c1380eade703b1d212b1d8ebe53b9ac4aae62b24df458c3ba34a6935",
+ "firma": "xg0ZM/G2H6xvXfGbv7d3eUFyk1Gzx+wA6NkMCHq6kWmys1Wa5B840RTMUShAJQXBez6aoeqmRXuft6lQt3iFDA==",
+ "note": "Ordini Amazon dalla posta: nome del prodotto e prezzo corretti",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.1.gdlupd"
 }
