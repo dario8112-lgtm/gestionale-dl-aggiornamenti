@@ -1,8 +1,8 @@
 {
- "versione": "2.23.9",
- "sha256": "1f5b3d8352fd9ab30fb2602d43d3d6ecd2a78944fa9364ef0e27505f70374836",
- "firma": "uEy3yDvRl5mZInSuw7oQz6sq8+6SxPfUfsGj9DKMN3mGWwEXE9OWqPkSI2dxn7FC7a7oET7y/L6EOZYJVnwSDg==",
- "note": "Ordini dalla posta: tabelle Runner, niente pubblicita' eBay, data di ricezione",
+ "versione": "2.24.0",
+ "sha256": "fe7fc690931a212a018cca1367f552c0a67d8499be2209e847da2524ea18bc61",
+ "firma": "xi7Gc7mTZip9qxUy+OfwETSp5X+3h6VaFZr/YTFV8DVFZhQpc0pKLYDf94SP2pgqqR3kDNuh9LpK75aY2NwzAg==",
+ "note": "Ordini dalla posta: righe in reverse charge nel DDT con R17c/R17b",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.23.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.24.0.gdlupd"
 }
