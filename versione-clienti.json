@@ -1,8 +1,8 @@
 {
- "versione": "2.25.0",
- "sha256": "afd6bbb377e761e8e1ea757e62b9b6fda8dfb2bedc73a8d56309a60fc83abcef",
- "firma": "rDGRxVB3EArZRdBylw0VPm07NypQ6er3vtfh5gr+grhhInO8jIZ7Z6Uv9+5au0XOv+I+ARsgS0p0H69XM7lBAg==",
- "note": "Preventivi e ordini: Configuratore PC con componenti Amazon nel budget e margine nei prezzi",
+ "versione": "2.25.1",
+ "sha256": "026650740590d047dad6982175db090b52519970e4e6c6ee7347444ca69b8af1",
+ "firma": "dpe1zW1EAUk211XBJHR4APEObzCvmC490O0clbp9FDXC6Vr42xHZFbkjtkwnG8h0nNFlNflgfx/akSPWTGcyDg==",
+ "note": "Configuratore PC: trova anche case e schede madri 'PC Gaming'",
  "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.1.gdlupd"
 }
