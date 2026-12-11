@@ -1,8 +1,8 @@
 {
- "versione": "2.26.4",
- "sha256": "4f0bca115d0a709992bd6f96d971cc3423a737a2698cdaf41bea1a63a153da59",
- "firma": "h143OHUu8RvkZN/fUBj9C6DGbUUga78ZsRjhy4CA/x7O1uQW86h7PzRO17uGIT4J/5JUORXK+soB0pcUatH0CQ==",
- "note": "Link per i colleghi: i link compaiono nella pagina del carico e vengono copiati",
+ "versione": "2.26.5",
+ "sha256": "32b1b7276cc5b86ce7c3c2c1bb64f6fbe081da21b4c94a5970dbbc0c3c448b36",
+ "firma": "TQQGskLzNJcpnxxrJAJeHB9Tp8ibnh4DNIUa5Lg43XssYKQ/qtUd64y7Y/FepUSMfTDkbUvHVRMn+2/RQgzRCg==",
+ "note": "Carichi resi Amazon: numero di difettosi per bancale",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.5.gdlupd"
 }
