@@ -1,8 +1,8 @@
 {
- "versione": "2.25.2",
- "sha256": "560692eb21686998db5a31eba845e265ce1be7cb8acb8561b82f0cb4bdd7eaee",
- "firma": "sD0pQZmJnph4Dgk/V1JvYTN2FFvBM01WiGtakRZiwDy+pzyb1iD6uWVTxxeAk/yhoPUgjaDx00S9dpX95qmKCw==",
- "note": "Opzioni: attivazione di fornitori e Amazon per i clienti con codice",
- "data": "2026-12-10",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.2.gdlupd"
+ "versione": "2.25.3",
+ "sha256": "071e0a18f7cb9e04aa38d44d0f3d425ab4574d54232b174f49a9f1764f1b5489",
+ "firma": "BcQx9Ll2ezX0Iiyxf4rCF4OcUIOBiIdnUJlFztFJKnruMsLivqn5RRmvqHv7xNUznw6V803PoLapmsj0n2Q5Bg==",
+ "note": "Carica prodotti da fattura: 'nuovo prodotto' crea davvero il prodotto; stesso codice fornitore non basta per abbinare",
+ "data": "2026-12-11",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.3.gdlupd"
 }
