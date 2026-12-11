@@ -1,8 +1,8 @@
 {
- "versione": "2.26.6",
- "sha256": "56756cf43c1534c0143ce81dcb56b650fd92b4e9a40bbdf3bd0890dcfb1bf813",
- "firma": "zIZI63zUX3FI5rLAhRW9CQuVvJLVqtCIZGAv8pvcz6R/rI3iQTiFMXNuznN7X3ZoN5THetaKJJOLPGxtMPYlDg==",
+ "versione": "2.26.7",
+ "sha256": "988da53cbe39a4fb7ec06d301ec1d051186a127109a7f8ea56556825107e8fd7",
+ "firma": "E3jiNdKaSuC5JgJuzPRCTC0J2BX01Uw8rkckwXwkzaqlZXY6Wu+07k3k2NTGyD3Bhkb8fviG9mJOYBmP5Od6Ag==",
  "note": "Carichi resi Amazon: costo del bancale anche IVA inclusa",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.7.gdlupd"
 }
