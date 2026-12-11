@@ -1,8 +1,8 @@
 {
- "versione": "2.25.6",
- "sha256": "0eed603b8e3ffe35ec10e11a35ca572669dba173ab4a0619c0279e4f0ac98059",
- "firma": "bhzoHIh2pZE1I/PZq+NLYb1lPKzuC30SDlkQ6uiIoK1W+wgZzOUvPbYqIlQqDFtTNfeHYZtJ+/zbIbJD8FFvDA==",
- "note": "Carichi resi Amazon: tutto schermo e prezzo di vendita netto e IVA inclusa",
+ "versione": "2.25.7",
+ "sha256": "3016c94fe1b18399519fa28cb083093a4bb36044f727e1f196ee757a9c3514cb",
+ "firma": "SgTuJDTCBu5yGt/FuDPeFVeQ3uLjTut0QeKfF2gqlpEXux/5hZRYxX4nogK2JVeiD5Q3XRfFvtoisBNskguRAA==",
+ "note": "Carichi resi Amazon: nuova grafica con riquadri dei totali",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.7.gdlupd"
 }
