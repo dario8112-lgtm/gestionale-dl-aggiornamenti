@@ -1,8 +1,8 @@
 {
- "versione": "2.25.7",
- "sha256": "3016c94fe1b18399519fa28cb083093a4bb36044f727e1f196ee757a9c3514cb",
- "firma": "SgTuJDTCBu5yGt/FuDPeFVeQ3uLjTut0QeKfF2gqlpEXux/5hZRYxX4nogK2JVeiD5Q3XRfFvtoisBNskguRAA==",
- "note": "Carichi resi Amazon: nuova grafica con riquadri dei totali",
+ "versione": "2.25.8",
+ "sha256": "87c9668a2bfeaf4aa06b834780426a27af700503ae3abdf8ae38fdc28b594c84",
+ "firma": "SLIxCAhuWolCcjOCA+2hZYEzvMfkJ0XyjxdyyfgsneUgHMmClOZM2jR8OW+hurN1Vcl7rnPAB2JCgT/sw3IIBw==",
+ "note": "Carichi resi Amazon: percentuale del prezzo di vendita modificabile",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.8.gdlupd"
 }
