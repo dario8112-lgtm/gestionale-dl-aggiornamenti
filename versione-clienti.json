@@ -1,8 +1,8 @@
 {
- "versione": "2.25.9",
- "sha256": "3e9ee26b7a89492146c02bb29cd3d43874d4b4940bb9a9d222b58e3b501d32c9",
- "firma": "7qiDYNaGLXqoAMcfdiUNhGS2/SPVuwwcV9c0vv0AS9pU0+7PspCb1/wKkZFBVYvUXi8KvoZz5MRaGr0f8x1dCQ==",
- "note": "Carichi resi Amazon: prezzo di vendita = costo + ricarico scelto",
+ "versione": "2.26.0",
+ "sha256": "9349272a48fc1bd7a354918b906697ccea04a658380ff873641603a0502d382d",
+ "firma": "1mSekbh71AgRjv5q6N8InJoRTpwr/Eqcd5ff9F7xF43MPJixQfcsGJCT5kCPvcKbfCkPKJfqfs7Hzdq4pL27DA==",
+ "note": "Carichi resi Amazon: numero di prodotti del bancale selezionato",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.0.gdlupd"
 }
