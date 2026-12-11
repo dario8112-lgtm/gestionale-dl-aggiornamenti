@@ -1,8 +1,8 @@
 {
- "versione": "2.25.5",
- "sha256": "324bca4b1de27fbd8ebcea899902277728b5e61c8fa35379b69bc809479e12e5",
- "firma": "qsi5dDE9WHtO7s7v2NN5v48w2ufAL3o45tcOvFNfe4L1/iHKIc1sXfkOHKhNJl7owJD51H+1YussZSswvwl1DQ==",
- "note": "Carichi resi Amazon: prezzo di vendita sempre meta' del nuovo",
+ "versione": "2.25.6",
+ "sha256": "0eed603b8e3ffe35ec10e11a35ca572669dba173ab4a0619c0279e4f0ac98059",
+ "firma": "bhzoHIh2pZE1I/PZq+NLYb1lPKzuC30SDlkQ6uiIoK1W+wgZzOUvPbYqIlQqDFtTNfeHYZtJ+/zbIbJD8FFvDA==",
+ "note": "Carichi resi Amazon: tutto schermo e prezzo di vendita netto e IVA inclusa",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.25.6.gdlupd"
 }
