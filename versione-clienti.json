@@ -1,8 +1,8 @@
 {
- "versione": "2.26.1",
- "sha256": "8861e27b0c9551b401b37cfe0c02fb2ee69f9c462ad0e5cce7ab973e2d669c81",
- "firma": "O7KNRvkSCcx9UwJOTtcvB2iNrodq8P+8by6Xnh2aHyDOaMJJLtY4rJmZ+tvEOTA5h7JY+k8nKWkRU9p1GlP8CQ==",
- "note": "Carichi resi Amazon: stato del reso in italiano con spiegazione",
+ "versione": "2.26.2",
+ "sha256": "7d85136a5406a45358347c917fba2b18930c084a2d6eee79ee16f80c984417be",
+ "firma": "/1CU3Te8GKAgL2cxc1hflq4VHVKlNddzjNRdei1bGfaoU5IUPa2AfdixGG2pBlRTjWOyPELHVL6zhN2Xo8e4DA==",
+ "note": "Carichi resi Amazon: link da mandare ai colleghi",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.2.gdlupd"
 }
