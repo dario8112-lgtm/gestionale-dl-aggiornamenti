@@ -1,8 +1,8 @@
 {
- "versione": "2.26.8",
- "sha256": "e7e765d6d3be518cfe97756c6a92de79ddd9cfa47152d501b8e705c138219fab",
- "firma": "D+YHFoLtBcYtiTS96sP6kgVs+OFEC0yomln7f6pS5i9PDJr7AZd+sn89L3gDTtZh5tGL0Qe+e4YVxFzgJ94OAQ==",
- "note": "Link per i colleghi cliccabili",
+ "versione": "2.26.9",
+ "sha256": "b27b82430ecf61ee1c40b1bdcc80e4eef1d9ff5319364d33e20a52a709ff4ac5",
+ "firma": "ts8SsRPe5qw7lj9WgucTwqIqpLGEOM3Kba/R1TyEcZUtNJ24nwP+w2lzeWGpTtt6bU5n+jvYJJcUgwlEHZ/dAg==",
+ "note": "Carichi resi Amazon: tolto il valore a nuovo, incasso IVA inclusa per bancale",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.8.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.9.gdlupd"
 }
