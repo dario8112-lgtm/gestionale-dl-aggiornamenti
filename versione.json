@@ -1,8 +1,8 @@
 {
- "versione": "2.26.0",
- "sha256": "9349272a48fc1bd7a354918b906697ccea04a658380ff873641603a0502d382d",
- "firma": "1mSekbh71AgRjv5q6N8InJoRTpwr/Eqcd5ff9F7xF43MPJixQfcsGJCT5kCPvcKbfCkPKJfqfs7Hzdq4pL27DA==",
- "note": "Carichi resi Amazon: numero di prodotti del bancale selezionato",
+ "versione": "2.26.1",
+ "sha256": "8861e27b0c9551b401b37cfe0c02fb2ee69f9c462ad0e5cce7ab973e2d669c81",
+ "firma": "O7KNRvkSCcx9UwJOTtcvB2iNrodq8P+8by6Xnh2aHyDOaMJJLtY4rJmZ+tvEOTA5h7JY+k8nKWkRU9p1GlP8CQ==",
+ "note": "Carichi resi Amazon: stato del reso in italiano con spiegazione",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.1.gdlupd"
 }
