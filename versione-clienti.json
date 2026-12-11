@@ -1,8 +1,8 @@
 {
- "versione": "2.26.2",
- "sha256": "7d85136a5406a45358347c917fba2b18930c084a2d6eee79ee16f80c984417be",
- "firma": "/1CU3Te8GKAgL2cxc1hflq4VHVKlNddzjNRdei1bGfaoU5IUPa2AfdixGG2pBlRTjWOyPELHVL6zhN2Xo8e4DA==",
- "note": "Carichi resi Amazon: link da mandare ai colleghi",
+ "versione": "2.26.3",
+ "sha256": "3702430e74a282bd382301a06432501d5d012990ee33a3af84a60a94ed34e6a2",
+ "firma": "spHH06yIIX9SFjs8evHbbr27lAWeRv9AUFaT+s13KNgW4DeTZCO65rqhjOS+oEHF8XlxSVlmnoE2fRmN8EAfBg==",
+ "note": "Link per i colleghi: funziona anche senza Gestionale dal cellulare attivo",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.3.gdlupd"
 }
