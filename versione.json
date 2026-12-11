@@ -1,8 +1,8 @@
 {
- "versione": "2.26.3",
- "sha256": "3702430e74a282bd382301a06432501d5d012990ee33a3af84a60a94ed34e6a2",
- "firma": "spHH06yIIX9SFjs8evHbbr27lAWeRv9AUFaT+s13KNgW4DeTZCO65rqhjOS+oEHF8XlxSVlmnoE2fRmN8EAfBg==",
- "note": "Link per i colleghi: funziona anche senza Gestionale dal cellulare attivo",
+ "versione": "2.26.4",
+ "sha256": "4f0bca115d0a709992bd6f96d971cc3423a737a2698cdaf41bea1a63a153da59",
+ "firma": "h143OHUu8RvkZN/fUBj9C6DGbUUga78ZsRjhy4CA/x7O1uQW86h7PzRO17uGIT4J/5JUORXK+soB0pcUatH0CQ==",
+ "note": "Link per i colleghi: i link compaiono nella pagina del carico e vengono copiati",
  "data": "2026-12-11",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.26.4.gdlupd"
 }
