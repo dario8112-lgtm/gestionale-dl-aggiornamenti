@@ -1,8 +1,8 @@
 {
- "versione": "2.27.5",
- "sha256": "74a35db26d11e83210d98eedac7dc4e016fea43d4fbf2546d9b417de840031d4",
- "firma": "OlJdNghHWSowfRoLXwtN0shmAPGePt6iXgb3N/SG/YugXO7Q/Y3YkQm3PQmsi7Kj9ct1//QDXEu8Asffc2gpBA==",
- "note": "Finestre iPhone a tutto schermo",
+ "versione": "2.27.6",
+ "sha256": "14db54ac0f580001ceaad9da5fd1d0f0dd4a56527cddcc0ce2acda5a735ceeeb",
+ "firma": "maxklSS0ST/sox51NccB5qLiPfcQGeW/GDZ0DF4Bk3DNuCTgXe7gBKJYQziZHHyrhGsDMEkbFWinsmZRBdEaCg==",
+ "note": "iPhone rigenerati HK (The Parts) in preventivi e ordini",
  "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.6.gdlupd"
 }
