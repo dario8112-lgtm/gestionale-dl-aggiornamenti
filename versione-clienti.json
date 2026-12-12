@@ -1,8 +1,8 @@
 {
- "versione": "2.27.7",
- "sha256": "47d664f61f84dea4ca291b568e0c39ac040dd5d73c269f7462c285477314072e",
- "firma": "hUOGAdgzQItxmrMbhwjmOjymFSuKsKp8D2nPlG4V0lNEbvFsGzqbcbe7FdAEtyxMSI2GkIqX2+kEFOjTB7JRAQ==",
- "note": "Nome del fornitore sui pulsanti preventivo",
+ "versione": "2.27.8",
+ "sha256": "c2385d76897d3aff4876918be81a2f8d4ec462a06dc9f65bd0c16c71758fd82c",
+ "firma": "UvnaiVrNQEbN6PWa7mj3Tv5Qu5G4xvKcgTxyIi+9M+QfebZIkOguxHtiT3NReUdxACRbv9jSCp/sZZlYNyoMAQ==",
+ "note": "Accesso e-Pol e The Parts compilato dalla Cassaforte",
  "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.8.gdlupd"
 }
