@@ -1,8 +1,8 @@
 {
- "versione": "2.27.3",
- "sha256": "c6c264e79bfd438da107d5d812509f12e28ca6856f503fca3c5826e79983a21b",
- "firma": "AdVxpGogWavJiNyl+bd+LCikkFZEh3igSIChHjgx3HMqKkObFyI+S1XC+xLZ0d7bmsIvJGAZcrJ9rn6qe4fhDA==",
- "note": "Preventivo iPhone nuovi da PhoneClick (archivio Mouse)",
+ "versione": "2.27.4",
+ "sha256": "7659657ee8f227f93ba1e3016fc61318ac7307cf913c392182eeb6064dd7cb5c",
+ "firma": "kYWogGjxrjO9zejGDIY7ubMRvS0Rw5h5aLKCIs3JUzYtLheyTzpeld+uTG2zrWT4BBU0pNK+1pcdeEZCwzxUCg==",
+ "note": "iPhone rigenerati e-Pol e nuovi PhoneClick in preventivi e ordini (archivio Mouse)",
  "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.4.gdlupd"
 }
