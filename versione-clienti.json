@@ -1,8 +1,8 @@
 {
- "versione": "2.27.0",
- "sha256": "a1468bf8db71c561c8af2867d86bbe30bd9b4c3bb755c4f56752414caaa987a9",
- "firma": "W5XBP+aZcvjtrg1m8FQN3bYiYng/4p5bvHtQ+99XwKKVIO+FPEAbSToF4/j/1jKn9kcFT+jPUE0KV6wYGutPAQ==",
- "note": "Carichi resi Amazon: foto del prodotto accanto alla descrizione",
+ "versione": "2.27.1",
+ "sha256": "2dc3e580b2cea170d3d65b809a5afe1f914da7ca54daf927c97f888c2acdf978",
+ "firma": "y+9hUIt4YZtP7YCN071dFHTATpfhJ1Nre677UoWyy9BStXgBXg1WtUdF0UlARVRurI2OARVbCQ3iDmFhaglyDA==",
+ "note": "Carichi resi: foto prodotti visibili",
  "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.1.gdlupd"
 }
