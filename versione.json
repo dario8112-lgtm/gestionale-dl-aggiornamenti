@@ -1,8 +1,8 @@
 {
- "versione": "2.27.2",
- "sha256": "ed0d777646e9f10d12ff2fb4d4e22f68a520e8f6fa90a7f218cc1c1a7cddaae3",
- "firma": "XkbgkV5nfzvRqQyaVtAxLg9lhAdGQQVeVUllSl3iV0wOdiB2v7qFjuvdFL3cCYnDUHirFddC9ip31SsXX4DeAA==",
- "note": "Carichi resi: foto mancanti prese dalla pagina Amazon",
+ "versione": "2.27.3",
+ "sha256": "c6c264e79bfd438da107d5d812509f12e28ca6856f503fca3c5826e79983a21b",
+ "firma": "AdVxpGogWavJiNyl+bd+LCikkFZEh3igSIChHjgx3HMqKkObFyI+S1XC+xLZ0d7bmsIvJGAZcrJ9rn6qe4fhDA==",
+ "note": "Preventivo iPhone nuovi da PhoneClick (archivio Mouse)",
  "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.3.gdlupd"
 }
