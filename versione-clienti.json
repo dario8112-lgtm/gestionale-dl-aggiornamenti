@@ -1,8 +1,8 @@
 {
- "versione": "2.27.4",
- "sha256": "7659657ee8f227f93ba1e3016fc61318ac7307cf913c392182eeb6064dd7cb5c",
- "firma": "kYWogGjxrjO9zejGDIY7ubMRvS0Rw5h5aLKCIs3JUzYtLheyTzpeld+uTG2zrWT4BBU0pNK+1pcdeEZCwzxUCg==",
- "note": "iPhone rigenerati e-Pol e nuovi PhoneClick in preventivi e ordini (archivio Mouse)",
+ "versione": "2.27.5",
+ "sha256": "74a35db26d11e83210d98eedac7dc4e016fea43d4fbf2546d9b417de840031d4",
+ "firma": "OlJdNghHWSowfRoLXwtN0shmAPGePt6iXgb3N/SG/YugXO7Q/Y3YkQm3PQmsi7Kj9ct1//QDXEu8Asffc2gpBA==",
+ "note": "Finestre iPhone a tutto schermo",
  "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.5.gdlupd"
 }
