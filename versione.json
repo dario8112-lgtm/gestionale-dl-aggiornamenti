@@ -1,8 +1,8 @@
 {
- "versione": "2.28.0",
- "sha256": "30d84156baf7d8a24496c193cd8ef4e339cca8448373a6d568befa3bf5ffe869",
- "firma": "SGOOAp7WsZ9kWAbdGExEnEbaKxFLx0brAhphDQWiceniFiExs083BDP8ht2h8SkYgoUY9DTTMT4hoV0fYrIGDA==",
- "note": "Strumenti: abbinamenti IVA al margine per IMEI (PDF trimestrale)",
+ "versione": "2.28.1",
+ "sha256": "a8d30ffb241f930205c5866169907931f9a5c5e340434b4b54e167c8c14faef3",
+ "firma": "3YoIzcCjRaFuY9biSsU1KqBa18xFC4VzJtlTfoYU2bqfHO7iiRi+y7EAwBH0hKvOwrI2NoXE+bkIo9CpPuiyBA==",
+ "note": "Nuovo documento Ritiro da privato con modulo da firmare",
  "data": "2026-12-13",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.1.gdlupd"
 }
