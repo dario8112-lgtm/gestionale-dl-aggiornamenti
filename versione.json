@@ -1,8 +1,8 @@
 {
- "versione": "2.27.9",
- "sha256": "1e81a676db68bbf0bb3936ae779688a39afb587743fa28c4485214a97c958088",
- "firma": "otxkmOiHCojuTIrTOXYpik3dRtMSa/FAjAEMN0O8LZhqcBFSkvZqCIp80XkMYdoU59sowvyGqjjgGjI3t2HEDw==",
- "note": "Webroot: SMS corto per chi non ha WhatsApp",
+ "versione": "2.28.0",
+ "sha256": "30d84156baf7d8a24496c193cd8ef4e339cca8448373a6d568befa3bf5ffe869",
+ "firma": "SGOOAp7WsZ9kWAbdGExEnEbaKxFLx0brAhphDQWiceniFiExs083BDP8ht2h8SkYgoUY9DTTMT4hoV0fYrIGDA==",
+ "note": "Strumenti: abbinamenti IVA al margine per IMEI (PDF trimestrale)",
  "data": "2026-12-13",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.0.gdlupd"
 }
