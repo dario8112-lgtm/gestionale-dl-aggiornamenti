@@ -1,8 +1,8 @@
 {
- "versione": "2.28.4",
- "sha256": "bdba13e93d87ca72d6b75a37f7b5e353ce0f92aa3974598cb3ad4a20eff68417",
- "firma": "ZDlZjjfmn47KPBpDScztjqH4I0vmHYQz5VjBYdP5gP85tvVfjSBSRb8zQqA5mdy2ynTsM/3nELfwCWapTYwCCg==",
- "note": "Foto dal cellulare: scelta fotocamera compatibile con Samsung",
+ "versione": "2.28.5",
+ "sha256": "7e413c275e4c106ab110bedce967e62f9a190baa517c5c5a35f5702f4f227c39",
+ "firma": "s9UbkxzX1ZSowQ9Z/RfcF2bob79g1HvEf0XtwCEY9xfLjEm3To2ha96zMKvtQWMRAsyu6+dH3QVSb0tMbCqdCw==",
+ "note": "Foto dal cellulare anche via Tailscale",
  "data": "2026-12-13",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.5.gdlupd"
 }
