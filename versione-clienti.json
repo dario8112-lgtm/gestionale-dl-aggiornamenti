@@ -1,8 +1,8 @@
 {
- "versione": "2.28.2",
- "sha256": "62bfde5e34e0aa3e66e7d8e69b5d5d39e997d9cf6bafbadeaf4307d7e774a5ca",
- "firma": "CvEc7vFeZsEG3A/LK1AdQoX+vcLLHAaU4JF/BPIuKJUX5aPEDSHOgzaITl11Xa0avk/EHR22WEQZ+2GbPFP4DQ==",
- "note": "Modulo ritiro stampabile senza chiudere il documento",
+ "versione": "2.28.3",
+ "sha256": "a9f3b447842dcb96b8f76c2e4440d1414e7d170dc6e927bcca1166c66d86f299",
+ "firma": "3dlm+E/RpKG5hE46FI7sP8ZW+wmV0D2Dy4Itj0+f6oSwjBloUDMRZP/stl0ESy9yd9ADfY+ndTQYAtVx2PU/BQ==",
+ "note": "Allegati: foto dal cellulare con QR",
  "data": "2026-12-13",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.3.gdlupd"
 }
