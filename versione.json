@@ -1,8 +1,8 @@
 {
- "versione": "2.27.8",
- "sha256": "c2385d76897d3aff4876918be81a2f8d4ec462a06dc9f65bd0c16c71758fd82c",
- "firma": "UvnaiVrNQEbN6PWa7mj3Tv5Qu5G4xvKcgTxyIi+9M+QfebZIkOguxHtiT3NReUdxACRbv9jSCp/sZZlYNyoMAQ==",
- "note": "Accesso e-Pol e The Parts compilato dalla Cassaforte",
- "data": "2026-12-12",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.8.gdlupd"
+ "versione": "2.27.9",
+ "sha256": "1e81a676db68bbf0bb3936ae779688a39afb587743fa28c4485214a97c958088",
+ "firma": "otxkmOiHCojuTIrTOXYpik3dRtMSa/FAjAEMN0O8LZhqcBFSkvZqCIp80XkMYdoU59sowvyGqjjgGjI3t2HEDw==",
+ "note": "Webroot: SMS corto per chi non ha WhatsApp",
+ "data": "2026-12-13",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.27.9.gdlupd"
 }
