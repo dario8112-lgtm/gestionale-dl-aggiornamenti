@@ -1,8 +1,8 @@
 {
- "versione": "2.28.6",
- "sha256": "c2fdd9464ebe4320906e4e57bb8d0df7f32d4c4cc53fce64cb43b010a476057c",
- "firma": "OarhooXzgbBXGTg1H4TvyBW2W7OeKO9d2ugqzzGWB0qUsa74ISGdIEnqxmr0MlSs9MhXca/ffyG1o430VLDqBg==",
- "note": "Scatta foto apre direttamente la fotocamera",
- "data": "2026-12-13",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.6.gdlupd"
+ "versione": "2.28.7",
+ "sha256": "d557d916a8bfd8c2673d71c2fbf57671daa12a16a4a47b4c46b390684bcb875d",
+ "firma": "l8298DExoXVrIITHlJwG1RIj4PV3lY64EHhK/ZxLt20yuIb18qNAr9wUwQ2TtfC99/sITTBOudT+0gAW3rF5CA==",
+ "note": "Ordini e-Pol dalla posta in Arrivo merce (archivio Mouse)",
+ "data": "2026-12-14",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.7.gdlupd"
 }
