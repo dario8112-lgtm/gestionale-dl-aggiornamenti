@@ -1,8 +1,8 @@
 {
- "versione": "2.28.9",
- "sha256": "86d768c374b9d210537abba57dbf8f6333170d04082050bd11bf9f8f6fa5eae5",
- "firma": "WQG+MQAQmaIVLHeFQvG+FPvyqqWxolm5wvFvkfu9mfuoFQwPDIRURpTFK+AVyXnibNYhNsjTHmyCWGekqn2BBw==",
- "note": "Merce e-Pol dal PDF della fattura accompagnatoria (IVA e codice per riga)",
+ "versione": "2.29.0",
+ "sha256": "cc080df59631781f2c268f9529389495ba46facc2aba0cd50d85a88d41a2c82f",
+ "firma": "VSpHjm+sYWol/jiCJW2KI3ZtSKchfNS47+tbTn59/mnkgXa7mjSdJvCfSlPlc2+jMUNX6jj7ZMmrCQ2UqRwADw==",
+ "note": "Merce e-Pol: anche DDT conto vendita, IVA margine (36) e IMEI",
  "data": "2026-12-14",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.0.gdlupd"
 }
