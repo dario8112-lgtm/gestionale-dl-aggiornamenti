@@ -1,8 +1,8 @@
 {
- "versione": "2.28.7",
- "sha256": "d557d916a8bfd8c2673d71c2fbf57671daa12a16a4a47b4c46b390684bcb875d",
- "firma": "l8298DExoXVrIITHlJwG1RIj4PV3lY64EHhK/ZxLt20yuIb18qNAr9wUwQ2TtfC99/sITTBOudT+0gAW3rF5CA==",
- "note": "Ordini e-Pol dalla posta in Arrivo merce (archivio Mouse)",
+ "versione": "2.28.8",
+ "sha256": "90da7795c7d01620399c7fa6b13518a1b9676f16a9754a90bf366c7bcb6be1f9",
+ "firma": "3c8bdWYOVI2f7dUqu0YPPKDf4TOaZIhyTXOfBAEWdvJZL/QZ8HCX++qDIntrvhnTUHjZILc4LacsJc4i1LrXCg==",
+ "note": "Ordini e-Pol: IVA per riga (reverse charge/margine), seriale e grado",
  "data": "2026-12-14",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.28.8.gdlupd"
 }
