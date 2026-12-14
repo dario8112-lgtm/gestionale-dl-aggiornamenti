@@ -1,8 +1,8 @@
 {
- "versione": "2.29.0",
- "sha256": "cc080df59631781f2c268f9529389495ba46facc2aba0cd50d85a88d41a2c82f",
- "firma": "VSpHjm+sYWol/jiCJW2KI3ZtSKchfNS47+tbTn59/mnkgXa7mjSdJvCfSlPlc2+jMUNX6jj7ZMmrCQ2UqRwADw==",
- "note": "Merce e-Pol: anche DDT conto vendita, IVA margine (36) e IMEI",
+ "versione": "2.29.1",
+ "sha256": "c9e38eed154cfb2cccac25a508cdbe010e0f806b60fd2d3509a93ec1e7aaec08",
+ "firma": "Ao76GbAHbK1OdAFBKCHY2DKpGgCJ/Be6kdKzkmXwY+tfTFIr79s8O7sB5tdl/UmLI9LR/pFmyUj1BB/LvbFSBQ==",
+ "note": "Merce e-Pol: categoria sui prodotti e sulle righe",
  "data": "2026-12-14",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.1.gdlupd"
 }
