@@ -1,8 +1,8 @@
 {
- "versione": "2.29.3",
- "sha256": "814fa557f72b1d06a0a2997cba472bd4206c457c54677284422531f202845059",
- "firma": "/fJjo4AXhELaPSvcMAgsjrKPSoUPWj5+rr5GZmL1GFT3jl2KMMd25i8exsy+RyGNlYG//AZrw54qlKLT3ifsCQ==",
- "note": "Pulsante Merce e-Pol negli Arrivi merce",
+ "versione": "2.29.4",
+ "sha256": "5faf3e09d95eb20c45a796ca704fea125f766da750a5949e0618fce1045e7028",
+ "firma": "A+rtqlhHO0bC5iifNMTKwfSCOFSGq1x0XGMhAOqy0PSP3zzydoLDe2664NKWj5g11qQLD9EPmqcrrZnG9yRXBg==",
+ "note": "Scheda prodotto: avviso chiaro se il salvataggio non riesce",
  "data": "2026-12-15",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.4.gdlupd"
 }
