@@ -1,8 +1,8 @@
 {
- "versione": "2.29.2",
- "sha256": "03718d10dfb28a06575dffe8ff6b8f2329fbfed80b4c56e5e3f93ccb80cb7e11",
- "firma": "j7mee0VRgdZ+oPufnIkBQMCrY7HJBuDjQgk+NJlF4pWh5xwEBnNpwS/pZX8I4WMANspaNh6iUfwA7b1k1qKtBQ==",
- "note": "Merce e-Pol: avviso prodotti già caricati",
+ "versione": "2.29.3",
+ "sha256": "814fa557f72b1d06a0a2997cba472bd4206c457c54677284422531f202845059",
+ "firma": "/fJjo4AXhELaPSvcMAgsjrKPSoUPWj5+rr5GZmL1GFT3jl2KMMd25i8exsy+RyGNlYG//AZrw54qlKLT3ifsCQ==",
+ "note": "Pulsante Merce e-Pol negli Arrivi merce",
  "data": "2026-12-15",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.3.gdlupd"
 }
