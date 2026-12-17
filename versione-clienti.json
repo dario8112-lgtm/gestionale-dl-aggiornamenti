@@ -1,8 +1,8 @@
 {
- "versione": "2.30.0",
- "sha256": "f78857e9b16ce6ed74294821084f8839a91f8751cda30c7b4c16d52d74599b8c",
- "firma": "ByxuTY0EVZktCYZ1d+26Dcpf7kEYGf4kh5fQ/Yl91OQvoPunA0heS4beXLj1NLb/wdPU0bXNgYUPjprCL2caBg==",
- "note": "Etichette pistacchio dentro l'area stampabile",
+ "versione": "2.30.1",
+ "sha256": "04c5d1dcc14186afb8a969063797b3c99c0edab621e844b045bd922bf72bc418",
+ "firma": "0Bq9wW65FLKZssV4VNHTunCreqummpVgRU5TrAjdJCzM9KpFUIEnS7PNyRmRdfgrb26TD2mmifoQ4cHNge3pAw==",
+ "note": "Etichette pistacchio: testo normale più marcato",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.1.gdlupd"
 }
