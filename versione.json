@@ -1,8 +1,8 @@
 {
- "versione": "2.30.9",
- "sha256": "a718703765c8abc5ca59105cd6406cd4cb4485fdd34953500ebbfef728063aa7",
- "firma": "wIPXJ2oyFyyAvATiHP0V2uTi0OQV+7C+uncWQ4mYBCm2SpmDxkdOTa47kurmctTGP2i3LGy0xXoFZAt2mnVsCg==",
- "note": "WhatsApp/e-mail dal documento senza mostrare la stampa",
+ "versione": "2.31.0",
+ "sha256": "0ee6c9b20b064bd196e5d69a1c99ec9a33de7124e84bfcd1b236398892e8a51f",
+ "firma": "i945oBl176TzsdEfcqS3MvzeufkYk0N4V6O1ZJfxkVrI6thwoUxy8Iz1AD9RwLpBGj6FX0q+tGZ5jSlDJWiXAw==",
+ "note": "WhatsApp/e-mail diretti anche con i modelli di stampa personalizzati",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.0.gdlupd"
 }
