@@ -1,8 +1,8 @@
 {
- "versione": "2.30.4",
- "sha256": "9351ed2c34d9153ce25e55c8e2f771547a8cf274ed7f834ad2c1c1a6ab603ce3",
- "firma": "7fWTJlB0YwYOe8bejNNdnKHa9isRDChGp43ABTiQTT88jveL6lLjlKO3LItFvUtluftN0uE1L9lr8qJuNKcpBg==",
- "note": "Etichetta spalmabile pistacchio fronte aggiornata",
+ "versione": "2.30.5",
+ "sha256": "0c68e97fcfd7c5a5a23578f0aafcfb66606e2a585c46b08f435eb0b5b91e739e",
+ "firma": "U8Opz1s6VsPucqIZmWv9v370XuNxGVKw6mhaGoEiO4yWXr0SXWsuu7EtZbCGkjxd4x701lLWUmFi4cGpdCwuAg==",
+ "note": "Documenti: pulsanti WhatsApp ed e-mail in basso",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.5.gdlupd"
 }
