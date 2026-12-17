@@ -91,7 +91,9 @@ class CassaforteAutofill : AutofillService() {
         // se la Cassaforte è già sbloccata e c'è un accesso adatto, si propone direttamente
         val r = FillResponse.Builder()
         if (Vault.sbloccata()) {
-            Vault.adatte(this, c.dominio, c.pacchetto).take(3).forEach { v -> r.addDataset(dataset(this, c, v, spec())) }
+            Vault.adatte(this, c.dominio, c.pacchetto).take(3).also { l ->
+                Diagnostica.scrivi(this, "proposti per ${c.dominio ?: c.pacchetto}: ${l.joinToString { it.nome }.ifBlank { "nessuno (solo Cassaforte DL)" }}")
+            }.forEach { v -> r.addDataset(dataset(this, c, v, spec())) }
         }
         val i = Intent(this, AuthActivity::class.java)
             .putExtra("dominio", c.dominio).putExtra("pacchetto", c.pacchetto)

@@ -246,15 +246,23 @@ object Vault {
     fun ricorda(c: Context, chiaveApp: String, id: Long) { prefs(c).edit().putLong("abb:$chiaveApp", id).apply() }
 
     /** Voci adatte a un sito (dominio web) o a un'app (nome pacchetto). */
+    private val GENERICI = setOf("com", "it", "net", "org", "eu", "app", "apps", "android", "mobile", "login", "www", "client", "official", "my", "the")
+    private fun ip(h: String) = Regex("^[0-9.:]+$").matches(h)
+
+    /** Voci adatte a un sito (dominio web) o a un'app (nome pacchetto). Meglio proporre nulla che proporre quelle sbagliate. */
     fun adatte(c: Context, dominio: String?, pacchetto: String?): List<Voce> {
         val chiaveApp = dominio?.takeIf { it.isNotBlank() } ?: pacchetto ?: ""
         val rid = ricordato(c, chiaveApp)
         val d = dominio?.removePrefix("www.")?.lowercase()
+        // parti significative del nome dell'app: it.iren.irenyou -> [iren, irenyou]
+        val parti = pacchetto.orEmpty().lowercase().split('.', '_').filter { it.length >= 3 && it !in GENERICI }
         return voci.filter { v ->
-            val h = host(v.sito); if (v.id == rid) return@filter true
-            if (h.isBlank()) return@filter false
-            if (!d.isNullOrBlank()) d == h || d.endsWith(".$h") || h.endsWith(".$d")
-            else pacchetto != null && radice(h).length >= 3 && pacchetto.lowercase().contains(radice(h).replace("-", ""))
+            if (v.id == rid) return@filter true
+            val h = host(v.sito); if (h.isBlank() || !h.contains('.')) return@filter false
+            if (!d.isNullOrBlank()) return@filter d == h || d.endsWith(".$h") || h.endsWith(".$d")
+            if (ip(h)) return@filter false
+            val r = radice(h).replace("-", "")
+            r.length >= 4 && r !in GENERICI && parti.any { p -> p == r || (p.startsWith(r) && r.length >= 4) || (r.startsWith(p) && p.length >= 4) }
         }.sortedByDescending { it.id == rid }
     }
 }
