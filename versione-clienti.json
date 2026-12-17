@@ -1,8 +1,8 @@
 {
- "versione": "2.30.8",
- "sha256": "7c98924cb7b6d76c76405b8df7edca4a37d1de9798f6c459ec159c6f4aa7f8f6",
- "firma": "rBbMpgL9X4GzQovQ48O3D7+1eXE+8nnTQ2cEscRZjBbAoVc+cRv8Fdkr4NN+zddOo2vKj6j7xSs5awpEKQbUBA==",
- "note": "Pulsanti WhatsApp ed e-mail diretti, senza finestra di stampa",
+ "versione": "2.30.9",
+ "sha256": "a718703765c8abc5ca59105cd6406cd4cb4485fdd34953500ebbfef728063aa7",
+ "firma": "wIPXJ2oyFyyAvATiHP0V2uTi0OQV+7C+uncWQ4mYBCm2SpmDxkdOTa47kurmctTGP2i3LGy0xXoFZAt2mnVsCg==",
+ "note": "WhatsApp/e-mail dal documento senza mostrare la stampa",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.8.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.9.gdlupd"
 }
