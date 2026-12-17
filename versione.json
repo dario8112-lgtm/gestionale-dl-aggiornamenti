@@ -1,8 +1,8 @@
 {
- "versione": "2.30.6",
- "sha256": "3e92fd434108fa8a3bcf8698c58fd3726182718efbbb7a8cb39790c37cd475c8",
- "firma": "gdgCEQgX4Am3whOi3pnw9mf5xwjM+bue715Au8jEWvXSWl+tyjy6ZV+DLSRRGMpaWeHQz1BPWgQrXNcawnFgAA==",
- "note": "Abbinamenti IVA al margine: scelta del magazzino",
+ "versione": "2.30.7",
+ "sha256": "0904da83f6118d151e6d3a8510b51779c310584ec277ecc3e544922184f4a384",
+ "firma": "v/751cHnguyE0z92r9P9elp8u4J89bxb0NXgl1oD7U0+jF1aSVQAFKWrL2iDBGVofBTaDkcC3Kq+G7YQtqZqAQ==",
+ "note": "Abbinamenti margine: fascicolo con fatture di vendita e d'acquisto SDI",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.7.gdlupd"
 }
