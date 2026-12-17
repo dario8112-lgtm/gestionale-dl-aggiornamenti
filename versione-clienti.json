@@ -1,8 +1,8 @@
 {
- "versione": "2.29.6",
- "sha256": "3287f5623ded91455302d0d16cc2d48105ec8604d28518fae9828844cd83fe7c",
- "firma": "AxZRG99Gw7IDAoHzDIRt8IW3+ZMTbJntEF1yzS+kwEPMMzxEm27DMNWCfbyPwdUjXTr8kAzlG+Hr7/2KZX/gBw==",
- "note": "Stampa/PDF: scadenze saldate con SALDATA il ...",
+ "versione": "2.29.7",
+ "sha256": "450f2371e9c763a87495f2a7951f5f2a5b77d0fc24dcffa4f5f471df337e119a",
+ "firma": "3QdIhq4WGHW79mJz7cHBd9cw+aH1ssD2XAnUhkpetg4JIsNDwnoBc17fuoFBGnu9EBc5gimEqMhHIFAzCWrLBg==",
+ "note": "Stampa: SALDATA accanto agli importi (correzione)",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.7.gdlupd"
 }
