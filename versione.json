@@ -1,8 +1,8 @@
 {
- "versione": "2.29.5",
- "sha256": "a658e38efef50e3d81dd5fee35e150164ad1a8698c0ebe0142be4447ee8f53f6",
- "firma": "klYnVzPdPBfEbWSMSXE78uxGx4aOlA0b25rbUsVBBtkS34CYzkx5wXcBnI+RWAZeSyDo5S6vKU8BBY86f24iAw==",
- "note": "Fattura elettronica: IVA del riepilogo calcolata come vuole lo SDI con prezzi IVA inclusa (scarto 00421)",
+ "versione": "2.29.6",
+ "sha256": "3287f5623ded91455302d0d16cc2d48105ec8604d28518fae9828844cd83fe7c",
+ "firma": "AxZRG99Gw7IDAoHzDIRt8IW3+ZMTbJntEF1yzS+kwEPMMzxEm27DMNWCfbyPwdUjXTr8kAzlG+Hr7/2KZX/gBw==",
+ "note": "Stampa/PDF: scadenze saldate con SALDATA il ...",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.6.gdlupd"
 }
