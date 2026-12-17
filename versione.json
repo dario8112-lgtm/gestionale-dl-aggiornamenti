@@ -1,8 +1,8 @@
 {
- "versione": "2.29.9",
- "sha256": "500503b34886178cf22ce5a0af5556867b9f8f15e691c0b010790104f293efbc",
- "firma": "XcJlw7sY5y3VooSmkHD7PwSoRcw851f37RM6X4Zjf9jo6anQgSi2yui1Kky6Uz5DcDAjDc/8leh/v/P+Mi4hDQ==",
- "note": "Etichetta Crema spalmabile al pistacchio 62x29 con logo (Affari di Famiglia)",
+ "versione": "2.30.0",
+ "sha256": "f78857e9b16ce6ed74294821084f8839a91f8751cda30c7b4c16d52d74599b8c",
+ "firma": "ByxuTY0EVZktCYZ1d+26Dcpf7kEYGf4kh5fQ/Yl91OQvoPunA0heS4beXLj1NLb/wdPU0bXNgYUPjprCL2caBg==",
+ "note": "Etichette pistacchio dentro l'area stampabile",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.9.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.0.gdlupd"
 }
