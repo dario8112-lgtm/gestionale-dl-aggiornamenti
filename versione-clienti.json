@@ -1,8 +1,8 @@
 {
- "versione": "2.29.7",
- "sha256": "450f2371e9c763a87495f2a7951f5f2a5b77d0fc24dcffa4f5f471df337e119a",
- "firma": "3QdIhq4WGHW79mJz7cHBd9cw+aH1ssD2XAnUhkpetg4JIsNDwnoBc17fuoFBGnu9EBc5gimEqMhHIFAzCWrLBg==",
- "note": "Stampa: SALDATA accanto agli importi (correzione)",
+ "versione": "2.29.8",
+ "sha256": "622cabdc79880fde2020498c7bdf649a78430c5346692a0345a3700f58a80215",
+ "firma": "4Mpl8IQmLaagEIpFGCqXGCn9//UginEJeYsuUfAVjyNzIS+GFrnguwwBhwWgnlKqd0bRl6U/aCxkiku30xGZAg==",
+ "note": "Etichetta ingredienti crema pistacchio 62x29 (Affari di Famiglia)",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.8.gdlupd"
 }
