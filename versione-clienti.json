@@ -1,8 +1,8 @@
 {
- "versione": "2.29.4",
- "sha256": "5faf3e09d95eb20c45a796ca704fea125f766da750a5949e0618fce1045e7028",
- "firma": "A+rtqlhHO0bC5iifNMTKwfSCOFSGq1x0XGMhAOqy0PSP3zzydoLDe2664NKWj5g11qQLD9EPmqcrrZnG9yRXBg==",
- "note": "Scheda prodotto: avviso chiaro se il salvataggio non riesce",
- "data": "2026-12-15",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.4.gdlupd"
+ "versione": "2.29.5",
+ "sha256": "a658e38efef50e3d81dd5fee35e150164ad1a8698c0ebe0142be4447ee8f53f6",
+ "firma": "klYnVzPdPBfEbWSMSXE78uxGx4aOlA0b25rbUsVBBtkS34CYzkx5wXcBnI+RWAZeSyDo5S6vKU8BBY86f24iAw==",
+ "note": "Fattura elettronica: IVA del riepilogo calcolata come vuole lo SDI con prezzi IVA inclusa (scarto 00421)",
+ "data": "2026-12-17",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.29.5.gdlupd"
 }
