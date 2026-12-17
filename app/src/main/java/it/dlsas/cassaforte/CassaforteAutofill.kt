@@ -105,6 +105,20 @@ class CassaforteAutofill : AutofillService() {
         r.addDataset(Dataset.Builder(riga(this, "🔐 Cassaforte DL", sotto))
             .apply { ids.forEach { if (inl != null) setValue(it, null, riga(this@CassaforteAutofill, "🔐 Cassaforte DL", sotto), inl) else setValue(it, null) } }
             .setAuthentication(pi.intentSender).build())
+        // icona piccola fissa a destra nella barra della tastiera: c'è sempre, anche quando non ci sono suggerimenti
+        if (specs.isNotEmpty()) runCatching {
+            val sp = specs.last()
+            if (UiVersions.getVersions(sp.style).contains(UiVersions.INLINE_UI_VERSION_1)) {
+                val attr = PendingIntent.getActivity(this, 1, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
+                val slice = InlineSuggestionUi.newContentBuilder(attr).setContentDescription("Cassaforte DL")
+                    .setStartIcon(android.graphics.drawable.Icon.createWithResource(this, R.mipmap.ic_launcher)).build().slice
+                val pin = InlinePresentation(slice, sp, true)
+                val pi2 = PendingIntent.getActivity(this, ((System.currentTimeMillis() + 1) and 0xffff).toInt(), i,
+                    PendingIntent.FLAG_MUTABLE or PendingIntent.FLAG_CANCEL_CURRENT)
+                val rv = riga(this, "🔐 Cassaforte DL", sotto)
+                r.addDataset(Dataset.Builder(rv).apply { ids.forEach { setValue(it, null, rv, pin) } }.setAuthentication(pi2.intentSender).build())
+            }
+        }.onFailure { Diagnostica.scrivi(this, "icona fissa non disponibile: ${it.message}") }
         // dopo il login Android chiede "Salvare in Cassaforte DL?"
         c.password?.let { pw ->
             r.setSaveInfo(SaveInfo.Builder(SaveInfo.SAVE_DATA_TYPE_USERNAME or SaveInfo.SAVE_DATA_TYPE_PASSWORD, arrayOf(pw))
