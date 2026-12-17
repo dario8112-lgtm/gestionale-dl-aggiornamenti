@@ -15,9 +15,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".AuthActivity" android:exported="false" android:windowSoftInputMode="adjustResize"
+        <activity android:name=".AuthActivity" android:exported="false" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"
             android:excludeFromRecents="true" android:theme="@style/Tema" />
-        <activity android:name=".SalvaActivity" android:exported="false" android:windowSoftInputMode="adjustResize"
+        <activity android:name=".SalvaActivity" android:exported="false" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"
             android:excludeFromRecents="true" android:theme="@style/Tema" />
         <service android:name=".CassaforteAutofill" android:exported="true"
             android:label="Cassaforte DL"

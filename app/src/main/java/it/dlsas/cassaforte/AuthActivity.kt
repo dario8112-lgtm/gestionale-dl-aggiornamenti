@@ -31,15 +31,13 @@ class AuthActivity : AppCompatActivity() {
         val adatte = Vault.adatte(this, campi.dominio, campi.pacchetto)
         val dove = campi.dominio ?: campi.pacchetto
         radice.addView(testo("Accesso per $dove", 14f, col = cTenue).apply { setPadding(dp(20), dp(14), dp(20), 0) })
-        var tutte = adatte.isEmpty()
-        lateinit var aggiorna: () -> Unit
-        val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        aggiorna = {
-            box.removeAllViews()
-            if (!tutte) box.addView(bottone("Mostra tutti gli accessi") { tutte = true; aggiorna() }, lp(top = 8, c = this).apply { leftMargin = dp(16); rightMargin = dp(16) })
-            box.addView(Elenco(this, "tocca per compilare") { scegli(it) }.vista { if (tutte) Vault.voci else adatte }, lp(0).apply { weight = 1f })
-        }
-        aggiorna(); radice.addView(box, lp(0).apply { weight = 1f })
+        // tutti gli accessi, con quelli adatti a questa app o sito in cima
+        val idAdatte = adatte.map { it.id }.toSet()
+        val elenco = adatte + Vault.voci.filter { it.id !in idAdatte }
+        radice.addView(Elenco(this, if (adatte.isEmpty()) "tocca per compilare" else "in cima quelli per questa app") { scegli(it) }.vista { elenco },
+            lp(0).apply { weight = 1f })
+        window.decorView.post { currentFocus?.clearFocus(); getSystemService(android.view.inputmethod.InputMethodManager::class.java)
+            ?.hideSoftInputFromWindow(window.decorView.windowToken, 0) }
     }
 
     private fun scegli(v: Voce) {
