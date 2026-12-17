@@ -1,8 +1,8 @@
 {
- "versione": "2.31.0",
- "sha256": "0ee6c9b20b064bd196e5d69a1c99ec9a33de7124e84bfcd1b236398892e8a51f",
- "firma": "i945oBl176TzsdEfcqS3MvzeufkYk0N4V6O1ZJfxkVrI6thwoUxy8Iz1AD9RwLpBGj6FX0q+tGZ5jSlDJWiXAw==",
- "note": "WhatsApp/e-mail diretti anche con i modelli di stampa personalizzati",
+ "versione": "2.31.1",
+ "sha256": "fd0d680f3f06bed1f0631f7140be7aaebd1ffc80f63337b157127bf605720d09",
+ "firma": "TEwwJcdkQw/pA6dutoQNWDspYK4orahtvHsqNqm3ZsBOVam/W75yPOps7x5TaTidFg2u8ahkUv7KtvhWRVW1Cw==",
+ "note": "Tolto il pulsante Carrelli fornitori dai documenti",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.1.gdlupd"
 }
