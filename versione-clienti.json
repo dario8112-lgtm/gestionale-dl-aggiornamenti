@@ -1,8 +1,8 @@
 {
- "versione": "2.30.1",
- "sha256": "04c5d1dcc14186afb8a969063797b3c99c0edab621e844b045bd922bf72bc418",
- "firma": "0Bq9wW65FLKZssV4VNHTunCreqummpVgRU5TrAjdJCzM9KpFUIEnS7PNyRmRdfgrb26TD2mmifoQ4cHNge3pAw==",
- "note": "Etichette pistacchio: testo normale più marcato",
+ "versione": "2.30.2",
+ "sha256": "abc63ef1d8693ee90be682ffdc1051ee17038f8c7f5878861e9df6203ffa66b3",
+ "firma": "/Gf8e/2r6FgvThlVtV1B0HDk33O1w+o2FvfNCkqY+WOw6bAYzYRBCt9ESjtRVkOVA+xPng3vEJiV9CepRQ/WAQ==",
+ "note": "Etichetta crema pistacchio: logo nero pieno e scritta leggibile",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.2.gdlupd"
 }
