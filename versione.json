@@ -1,8 +1,8 @@
 {
- "versione": "2.30.5",
- "sha256": "0c68e97fcfd7c5a5a23578f0aafcfb66606e2a585c46b08f435eb0b5b91e739e",
- "firma": "U8Opz1s6VsPucqIZmWv9v370XuNxGVKw6mhaGoEiO4yWXr0SXWsuu7EtZbCGkjxd4x701lLWUmFi4cGpdCwuAg==",
- "note": "Documenti: pulsanti WhatsApp ed e-mail in basso",
+ "versione": "2.30.6",
+ "sha256": "3e92fd434108fa8a3bcf8698c58fd3726182718efbbb7a8cb39790c37cd475c8",
+ "firma": "gdgCEQgX4Am3whOi3pnw9mf5xwjM+bue715Au8jEWvXSWl+tyjy6ZV+DLSRRGMpaWeHQz1BPWgQrXNcawnFgAA==",
+ "note": "Abbinamenti IVA al margine: scelta del magazzino",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.6.gdlupd"
 }
