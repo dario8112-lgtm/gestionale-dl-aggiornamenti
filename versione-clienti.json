@@ -1,8 +1,8 @@
 {
- "versione": "2.30.7",
- "sha256": "0904da83f6118d151e6d3a8510b51779c310584ec277ecc3e544922184f4a384",
- "firma": "v/751cHnguyE0z92r9P9elp8u4J89bxb0NXgl1oD7U0+jF1aSVQAFKWrL2iDBGVofBTaDkcC3Kq+G7YQtqZqAQ==",
- "note": "Abbinamenti margine: fascicolo con fatture di vendita e d'acquisto SDI",
+ "versione": "2.30.8",
+ "sha256": "7c98924cb7b6d76c76405b8df7edca4a37d1de9798f6c459ec159c6f4aa7f8f6",
+ "firma": "rBbMpgL9X4GzQovQ48O3D7+1eXE+8nnTQ2cEscRZjBbAoVc+cRv8Fdkr4NN+zddOo2vKj6j7xSs5awpEKQbUBA==",
+ "note": "Pulsanti WhatsApp ed e-mail diretti, senza finestra di stampa",
  "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.30.8.gdlupd"
 }
