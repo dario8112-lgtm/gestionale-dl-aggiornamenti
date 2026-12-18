@@ -1,8 +1,8 @@
 {
- "versione": "2.31.1",
- "sha256": "fd0d680f3f06bed1f0631f7140be7aaebd1ffc80f63337b157127bf605720d09",
- "firma": "TEwwJcdkQw/pA6dutoQNWDspYK4orahtvHsqNqm3ZsBOVam/W75yPOps7x5TaTidFg2u8ahkUv7KtvhWRVW1Cw==",
- "note": "Tolto il pulsante Carrelli fornitori dai documenti",
- "data": "2026-12-17",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.1.gdlupd"
+ "versione": "2.31.2",
+ "sha256": "84ce9cbc78990ba8948984eaf575fa1f74e80b912d50e271ec521ce84c9d56e3",
+ "firma": "AoEkAh5fsVX2/+oTJi830IU1cbMtnJ7vd8pyLiG/H5UumXOzNRCDcw8Hkpz/zbm4HVaJMeqAdSLEyXYj94RHAQ==",
+ "note": "Rigenerati e-Pol e HK: grado e batteria",
+ "data": "2026-12-18",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.2.gdlupd"
 }
