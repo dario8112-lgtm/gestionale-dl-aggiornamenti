@@ -1,8 +1,8 @@
 {
- "versione": "2.31.3",
- "sha256": "8204196c270108df70ae2607dadf09bb2366dab730cad6c4a321613b8dfdff5a",
- "firma": "nKdlFp/RWcPDdFdKNWBiTRNPLvfVzDPGscSjLAxLVgu+hUu0bnliDnojDnPhzbN1SRkeCBDBI9i7v58OIGIEBQ==",
- "note": "Finestre iPhone ridimensionabili, colonne allargabili, tutto schermo in alto",
+ "versione": "2.31.4",
+ "sha256": "dfe4d2a551bd30d1fb17c56ab0a14f65828abefc61955797cbd866227d083cda",
+ "firma": "6pWNZ4+rp91RwdRidslzG38nZ/lxJA7lmabMbD3d2LaEMSnZUmdaQkBdcSTdoNArZ/gqf3Jyi3TBbeokjF1lCw==",
+ "note": "Finestre iPhone: tutto schermo vero e tabella a tutta larghezza",
  "data": "2026-12-18",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.4.gdlupd"
 }
