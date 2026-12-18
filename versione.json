@@ -1,8 +1,8 @@
 {
- "versione": "2.31.4",
- "sha256": "dfe4d2a551bd30d1fb17c56ab0a14f65828abefc61955797cbd866227d083cda",
- "firma": "6pWNZ4+rp91RwdRidslzG38nZ/lxJA7lmabMbD3d2LaEMSnZUmdaQkBdcSTdoNArZ/gqf3Jyi3TBbeokjF1lCw==",
- "note": "Finestre iPhone: tutto schermo vero e tabella a tutta larghezza",
+ "versione": "2.31.5",
+ "sha256": "8a312e11de90dbaaa0d056b1b230ded2092b1163f709f832344aff812db2a4ac",
+ "firma": "jDsyOC1qpKPIxu14tY1dT1p6iYy69nVnjowDR/A9BGmyMy1lUZj8U0h8+eNNui6oL4E+3AAzSKVJVySL4+YpCA==",
+ "note": "Rigenerati e-Pol: percentuale batteria e grado corretti",
  "data": "2026-12-18",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.5.gdlupd"
 }
