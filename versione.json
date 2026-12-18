@@ -1,8 +1,8 @@
 {
- "versione": "2.31.2",
- "sha256": "84ce9cbc78990ba8948984eaf575fa1f74e80b912d50e271ec521ce84c9d56e3",
- "firma": "AoEkAh5fsVX2/+oTJi830IU1cbMtnJ7vd8pyLiG/H5UumXOzNRCDcw8Hkpz/zbm4HVaJMeqAdSLEyXYj94RHAQ==",
- "note": "Rigenerati e-Pol e HK: grado e batteria",
+ "versione": "2.31.3",
+ "sha256": "8204196c270108df70ae2607dadf09bb2366dab730cad6c4a321613b8dfdff5a",
+ "firma": "nKdlFp/RWcPDdFdKNWBiTRNPLvfVzDPGscSjLAxLVgu+hUu0bnliDnojDnPhzbN1SRkeCBDBI9i7v58OIGIEBQ==",
+ "note": "Finestre iPhone ridimensionabili, colonne allargabili, tutto schermo in alto",
  "data": "2026-12-18",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.3.gdlupd"
 }
