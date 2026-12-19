@@ -1,8 +1,8 @@
 {
- "versione": "2.33.8",
- "sha256": "545c7b6fc5f03483c197422802c9c215f1295bef756d7d33583f8897f96e63e2",
- "firma": "Po1ZpAwbr66tAvmtE/Q9THNuh+YPDpCHS2kAZUNLQmO0Q+4M3os0N0rYi+okbRH9V+/Ej2khRz6sjVgz660hCg==",
- "note": "Prezzi Amazon letti dalla pagina del prodotto (ASIN): prezzi e foto trovati per tutti",
+ "versione": "2.33.9",
+ "sha256": "c16a269404c48c4315a1e3104137cf661d7d81c88bada55b1ee3b0d4a9fae56f",
+ "firma": "hzm2JeM5xGIQRODMeh3WsIVSNCdqBe5vvI5/yrKay4aMAurHVP3TG3n1Tfe5nHt+Qxe0Pjo1LHRlSZQGjV4bCA==",
+ "note": "Prezzo Amazon sempre IVA inclusa, anche con account Business",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.8.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.9.gdlupd"
 }
