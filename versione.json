@@ -1,8 +1,8 @@
 {
- "versione": "2.31.6",
- "sha256": "3de5e17a9005c4d3b53462a22dd2c3e17579e94b7469415b4b4dcc5d679f48a6",
- "firma": "c5SIwx0F49CkMIvNxbqP+YLte4oaZ7hfhisn5FM+v3exIX5qI31miZoKBkmvT/8HKD+KkwFVmphTpfP2jYS4CA==",
- "note": "Fatture estere: riconosce anche Anthropic (Claude)",
+ "versione": "2.31.7",
+ "sha256": "3499f572b526fed47dd1ac3cfa1e7da0d6373809e91b4f0d9aa20ec88de3a9cd",
+ "firma": "R+m1u8wbqaomeSzxeFZp29cj3Rcq7GawvLTVoBzHKk4q8rCO5ILLlZa63mS8ZJJ3X7Esbqaftvmi3m6z//XpBg==",
+ "note": "Fatture Anthropic: descrizione presa dalla fattura (Claude Pro)",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.7.gdlupd"
 }
