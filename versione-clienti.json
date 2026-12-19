@@ -1,8 +1,8 @@
 {
- "versione": "2.33.6",
- "sha256": "a7b88e78ff57221585836d5b8a3ad8ffaac753e3640e50313825519f51fb1372",
- "firma": "OqAtjywWvE9dyW7NWu9F+9abE/H062g1SJ256ycWis2EYk83JwSRTyAV9jhM/OLLiwqN6IhaauqlXolysfYZAA==",
- "note": "Carico DDT e bancali: prezzo di vendita arrotondato a ,99, ASIN sempre salvato, prezzo Amazon letto da solo",
+ "versione": "2.33.7",
+ "sha256": "06b9d79e768120924d02f826e18d9b5bf5644276d6390a74c996a018aa0053c5",
+ "firma": "Oqq/F/atHUw/EzbTdcepy17TSnxaWwWL06n2ZlzZMyWkYyeR4KCwCA/czoi2TpybN7NtNebzwZi/fzaSE5jrCw==",
+ "note": "Arrotondamento a ,99 e prezzo Amazon automatico solo nell'archivio Affari di Famiglia",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.7.gdlupd"
 }
