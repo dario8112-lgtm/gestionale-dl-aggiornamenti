@@ -1,8 +1,8 @@
 {
- "versione": "2.33.4",
- "sha256": "ce6c892666bb1225a81c235c12f73dee0fb89c7ad11f8eced14752493b1a884b",
- "firma": "PGaAjxfowRmpN7dOHqMm9sjEmop55WVrWoiqkXglCvjWduq1YTNiW/8w9KxbKN1T8NKv71CLZYGKd5ASnC2ACA==",
- "note": "Prodotti: foto Amazon a sinistra della descrizione, cliccando apre la pagina su Amazon.it",
+ "versione": "2.33.5",
+ "sha256": "bd9895b0e9198935fb70302e1686d3e96f8a51c6f42fca74b6b5c2d4f74419ab",
+ "firma": "s+yy7XG91FKrcuXoUOW6ltgyCaVxsvUB3F6XIVW57z5M/qdzrwXGgri52HBFj/wMML6hnWCFeZQs1bPRHSqiBQ==",
+ "note": "Prodotti: colonna Prezzo Amazon e pulsante Prezzi Amazon per aggiornarla",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.5.gdlupd"
 }
