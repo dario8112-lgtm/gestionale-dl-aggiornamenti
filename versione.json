@@ -1,8 +1,8 @@
 {
- "versione": "2.31.5",
- "sha256": "8a312e11de90dbaaa0d056b1b230ded2092b1163f709f832344aff812db2a4ac",
- "firma": "jDsyOC1qpKPIxu14tY1dT1p6iYy69nVnjowDR/A9BGmyMy1lUZj8U0h8+eNNui6oL4E+3AAzSKVJVySL4+YpCA==",
- "note": "Rigenerati e-Pol: percentuale batteria e grado corretti",
- "data": "2026-12-18",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.5.gdlupd"
+ "versione": "2.31.6",
+ "sha256": "3de5e17a9005c4d3b53462a22dd2c3e17579e94b7469415b4b4dcc5d679f48a6",
+ "firma": "c5SIwx0F49CkMIvNxbqP+YLte4oaZ7hfhisn5FM+v3exIX5qI31miZoKBkmvT/8HKD+KkwFVmphTpfP2jYS4CA==",
+ "note": "Fatture estere: riconosce anche Anthropic (Claude)",
+ "data": "2026-12-19",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.6.gdlupd"
 }
