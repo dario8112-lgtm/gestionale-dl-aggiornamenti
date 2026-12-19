@@ -1,8 +1,8 @@
 {
- "versione": "2.33.7",
- "sha256": "06b9d79e768120924d02f826e18d9b5bf5644276d6390a74c996a018aa0053c5",
- "firma": "Oqq/F/atHUw/EzbTdcepy17TSnxaWwWL06n2ZlzZMyWkYyeR4KCwCA/czoi2TpybN7NtNebzwZi/fzaSE5jrCw==",
- "note": "Arrotondamento a ,99 e prezzo Amazon automatico solo nell'archivio Affari di Famiglia",
+ "versione": "2.33.8",
+ "sha256": "545c7b6fc5f03483c197422802c9c215f1295bef756d7d33583f8897f96e63e2",
+ "firma": "Po1ZpAwbr66tAvmtE/Q9THNuh+YPDpCHS2kAZUNLQmO0Q+4M3os0N0rYi+okbRH9V+/Ej2khRz6sjVgz660hCg==",
+ "note": "Prezzi Amazon letti dalla pagina del prodotto (ASIN): prezzi e foto trovati per tutti",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.8.gdlupd"
 }
