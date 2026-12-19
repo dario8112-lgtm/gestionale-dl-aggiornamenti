@@ -1,8 +1,8 @@
 {
- "versione": "2.32.3",
- "sha256": "ebc81a9536ffdf4db143ef7bfb57981cd0fc8573e35eca1ae2367ee9d784f72f",
- "firma": "XTxZhTuuHvKmL0Sryb9JzWmbsLglk0g2NBT50ZtVcdneEYF8hVdZCmANf4vP+MeXZOiyTb5HN4P+eBNb97Y+AQ==",
- "note": "Pulsanti iPhone negli elenchi: prima si guardano i disponibili, poi Crea ordine/preventivo con i selezionati",
+ "versione": "2.32.4",
+ "sha256": "0dbcbe02d15e6818e60b5f17823f290f0d39715d14e1e2bae783ba9ea659756d",
+ "firma": "nEOotR9JFLue6INE1Tw/5S9FW24FxhiHr9hvFHH9/8uE5ql2pLJB7wMOjt3es6vAqGP1NgtchIHGraS4uA0/Dg==",
+ "note": "Pulsanti iPhone negli elenchi cliccabili anche senza selezionare un documento",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.4.gdlupd"
 }
