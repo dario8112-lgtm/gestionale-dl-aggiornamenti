@@ -1,8 +1,8 @@
 {
- "versione": "2.31.7",
- "sha256": "3499f572b526fed47dd1ac3cfa1e7da0d6373809e91b4f0d9aa20ec88de3a9cd",
- "firma": "R+m1u8wbqaomeSzxeFZp29cj3Rcq7GawvLTVoBzHKk4q8rCO5ILLlZa63mS8ZJJ3X7Esbqaftvmi3m6z//XpBg==",
- "note": "Fatture Anthropic: descrizione presa dalla fattura (Claude Pro)",
+ "versione": "2.32.0",
+ "sha256": "b2ebf7b42f41f9f5c0021c053fb55378b90c0ed818b62bc7afff6cbcf05ea1ef",
+ "firma": "FBArWPSHChqq4GDtdE5tMLmH67ZR5KkjpiTAktA229pEJx+tf9aBJNpe+bzAdYiP3Of+iuvuuelhswJRtaE8Bg==",
+ "note": "Prova Gestionale DL: scegli a chi mandarlo (comune, dimensione, attività), invio WhatsApp ed e-mail con presentazione PDF, storico e risposte dei clienti",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.31.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.0.gdlupd"
 }
