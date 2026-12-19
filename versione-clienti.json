@@ -1,8 +1,8 @@
 {
- "versione": "2.33.1",
- "sha256": "b6453a427192b3ee16b68edc3a8760df4236bc43547debb7d689da3cd619fdea",
- "firma": "BqJn1pq/S4iB7ZWda9/XOX5qLps7VaieclIwGmq3GZLCdD4geg1O9SAowsuBoYAmv+wVCwGmW2Xz/qdLtzkPDg==",
- "note": "Carica in magazzino: la finestra si apre sopra il carico",
+ "versione": "2.33.2",
+ "sha256": "ea9d9b558676af97b3d988f11e035f64a759424b549d4d05c07c8eedd5a5abd2",
+ "firma": "xkUMDZkLdhlAUvhRTG/8rMUiwff98vqO45KkMH10WZQ+J+sireuAgdQyobOl4ywD4EF4f7KeNhOOPrLu/cmeBQ==",
+ "note": "Prodotti: nella tendina dei DDT compaiono anche i bancali di resi Amazon caricati",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.2.gdlupd"
 }
