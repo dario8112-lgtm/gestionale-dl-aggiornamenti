@@ -1,8 +1,8 @@
 {
- "versione": "2.32.0",
- "sha256": "b2ebf7b42f41f9f5c0021c053fb55378b90c0ed818b62bc7afff6cbcf05ea1ef",
- "firma": "FBArWPSHChqq4GDtdE5tMLmH67ZR5KkjpiTAktA229pEJx+tf9aBJNpe+bzAdYiP3Of+iuvuuelhswJRtaE8Bg==",
- "note": "Prova Gestionale DL: scegli a chi mandarlo (comune, dimensione, attività), invio WhatsApp ed e-mail con presentazione PDF, storico e risposte dei clienti",
+ "versione": "2.32.1",
+ "sha256": "20c1bcd405a24f5544964ccee546bd2cd4eb0be7989864b09eda8f71ae444aa9",
+ "firma": "9U19/dovUJLnb04zpvXVFl0McvdxJ7h0sc2HdmCdmyHKMzGDhG577+suaGGNdThg4zVr7q1TJpXhJopN4BTqCw==",
+ "note": "A chi proporre Gestionale DL: schermo intero, pulsanti sempre visibili, lente di ricerca funzionante",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.1.gdlupd"
 }
