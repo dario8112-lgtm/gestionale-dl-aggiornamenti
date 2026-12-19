@@ -1,8 +1,8 @@
 {
- "versione": "2.33.3",
- "sha256": "aec365258f4054ea4a91e8cd10aee34ab2d80d80f5835a171751822dce462798",
- "firma": "Eg6eOjaXNlqfAA7ZhlmaC+YN7LwCXsQsJtxrnIlzwWtdCrGcpPU1goNMpDcxc5ZrWFgBE/zXBdiW460iPbnmDg==",
- "note": "DDT fornitori: salta i bancali già caricati da Carichi resi Amazon, niente doppioni",
+ "versione": "2.33.4",
+ "sha256": "ce6c892666bb1225a81c235c12f73dee0fb89c7ad11f8eced14752493b1a884b",
+ "firma": "PGaAjxfowRmpN7dOHqMm9sjEmop55WVrWoiqkXglCvjWduq1YTNiW/8w9KxbKN1T8NKv71CLZYGKd5ASnC2ACA==",
+ "note": "Prodotti: foto Amazon a sinistra della descrizione, cliccando apre la pagina su Amazon.it",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.4.gdlupd"
 }
