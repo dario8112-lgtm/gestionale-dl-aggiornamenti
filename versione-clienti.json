@@ -1,8 +1,8 @@
 {
- "versione": "2.32.4",
- "sha256": "0dbcbe02d15e6818e60b5f17823f290f0d39715d14e1e2bae783ba9ea659756d",
- "firma": "nEOotR9JFLue6INE1Tw/5S9FW24FxhiHr9hvFHH9/8uE5ql2pLJB7wMOjt3es6vAqGP1NgtchIHGraS4uA0/Dg==",
- "note": "Pulsanti iPhone negli elenchi cliccabili anche senza selezionare un documento",
+ "versione": "2.33.0",
+ "sha256": "d12b411c31fc8bf9919b95a3b0ad2b33d03dff8cfc6de8a42b82f7c03f381a12",
+ "firma": "tR40H1CHc4jxCFWxVp1aONbpdrOn9jW9bwg8F7xCvSD7vBXlo/NG5fJPx94z67eHd+r468rJw8rB7SvkEetfAg==",
+ "note": "Carichi resi Amazon: Carica in magazzino per bancale (crea i prodotti, costo del DDT, vendita arrotondata a ,99)",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.0.gdlupd"
 }
