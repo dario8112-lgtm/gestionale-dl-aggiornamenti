@@ -1,8 +1,8 @@
 {
- "versione": "2.33.5",
- "sha256": "bd9895b0e9198935fb70302e1686d3e96f8a51c6f42fca74b6b5c2d4f74419ab",
- "firma": "s+yy7XG91FKrcuXoUOW6ltgyCaVxsvUB3F6XIVW57z5M/qdzrwXGgri52HBFj/wMML6hnWCFeZQs1bPRHSqiBQ==",
- "note": "Prodotti: colonna Prezzo Amazon e pulsante Prezzi Amazon per aggiornarla",
+ "versione": "2.33.6",
+ "sha256": "a7b88e78ff57221585836d5b8a3ad8ffaac753e3640e50313825519f51fb1372",
+ "firma": "OqAtjywWvE9dyW7NWu9F+9abE/H062g1SJ256ycWis2EYk83JwSRTyAV9jhM/OLLiwqN6IhaauqlXolysfYZAA==",
+ "note": "Carico DDT e bancali: prezzo di vendita arrotondato a ,99, ASIN sempre salvato, prezzo Amazon letto da solo",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.6.gdlupd"
 }
