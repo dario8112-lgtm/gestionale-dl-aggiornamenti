@@ -1,8 +1,8 @@
 {
- "versione": "2.32.1",
- "sha256": "20c1bcd405a24f5544964ccee546bd2cd4eb0be7989864b09eda8f71ae444aa9",
- "firma": "9U19/dovUJLnb04zpvXVFl0McvdxJ7h0sc2HdmCdmyHKMzGDhG577+suaGGNdThg4zVr7q1TJpXhJopN4BTqCw==",
- "note": "A chi proporre Gestionale DL: schermo intero, pulsanti sempre visibili, lente di ricerca funzionante",
+ "versione": "2.32.2",
+ "sha256": "1dd9199e74c421b0c2f95ee21b96d6975b763659fd9c49cee61b8c86d46ea0b7",
+ "firma": "eOjOMwZKfpsVYlcsaKoh1V50y5IfqK1Vu01Woj77I33fupxXU1afNsvsDt+ZQ/VNaaR5RgAP4DEE9oMckZWEBg==",
+ "note": "Pulsanti preventivo iPhone anche in fondo agli elenchi Ordini clienti e Preventivi (MOUSE SRL)",
  "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.32.2.gdlupd"
 }
