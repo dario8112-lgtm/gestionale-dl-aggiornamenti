@@ -1,8 +1,8 @@
 {
- "versione": "2.34.0",
- "sha256": "c26b8916d94d3cf94e134e9551a6f406815b6983dcc6b7d119c00971b01a6983",
- "firma": "zDS7HqTt0C0vimbap8SADhW0XsuUlmZTqyy/O3dgPXE/RiQQBnr7p0NaefPPVkJ2JA82CcTsVt9mxLGkh5uwCQ==",
- "note": "Prova Gestionale DL: pulsante Manda e-mail anche ai clienti già contattati",
+ "versione": "2.34.1",
+ "sha256": "db09f408716e1bd0b5e7f416bc2fa5960eeb222bc621cda1d05e887ea35d8c0e",
+ "firma": "GPJyfc/k0HTVXYOjMM7Xz8WFyJz4NaGjPDsAbf5BCDhXcS4F296YFB/JsUXaq7KXI3eaXFYwReonpVjcL62QBA==",
+ "note": "Manda e-mail: finestre in primo piano e elenco leggibile",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.1.gdlupd"
 }
