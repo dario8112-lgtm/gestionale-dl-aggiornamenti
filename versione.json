@@ -1,8 +1,8 @@
 {
- "versione": "2.34.6",
- "sha256": "00cb92af286d3d4d7bd85b1f8be0a0dbaabe5bb6af47848fb3e60551974369d2",
- "firma": "ssL+jq7E28jmgdeE9zGd/t7t1pNG7Ogd6BYAvopuUXLyIosAKuPL+vjoe5Z9vOgTq9PRXuXvEReFcNAUL7KSDA==",
- "note": "Movimenti magazzino: la categoria è quella scritta nella riga del documento (fattura, scontrino…), non solo quella del prodotto",
+ "versione": "2.34.7",
+ "sha256": "66f7c7614e267c202162acbbfd8421e5081925f14a233da27f59c9989a083931",
+ "firma": "5CkqCBP9EBlH9wMJRq9fjTyFe6hiTidIgP2ghN32ZJGzC2/x2+1K66Avn/D5ZNZ3DnzEnH0gcabdnCmKq7+bDQ==",
+ "note": "Ricerca nei documenti: trova anche le descrizioni e i codici dei prodotti nelle righe e il commento",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.7.gdlupd"
 }
