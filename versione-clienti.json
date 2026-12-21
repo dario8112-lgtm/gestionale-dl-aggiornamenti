@@ -1,8 +1,8 @@
 {
- "versione": "2.34.7",
- "sha256": "66f7c7614e267c202162acbbfd8421e5081925f14a233da27f59c9989a083931",
- "firma": "5CkqCBP9EBlH9wMJRq9fjTyFe6hiTidIgP2ghN32ZJGzC2/x2+1K66Avn/D5ZNZ3DnzEnH0gcabdnCmKq7+bDQ==",
- "note": "Ricerca nei documenti: trova anche le descrizioni e i codici dei prodotti nelle righe e il commento",
+ "versione": "2.35.0",
+ "sha256": "bae6dd1c2d1d690efa9ac5f1493e29e907454f541d8948d93ed9974f2aba2345",
+ "firma": "paQCwnEfgQAndHW9kTDrKhOScN14CiuGWTdFb1Jh+zCTVIb2hD7kN0UqCIgfowBke6dWAUHeL8UO6CgPKjmAAw==",
+ "note": "Pagamento PayPal/Klarna: +5% automatico sulle righe e link di pagamento online (con QR) dal sito, su PDF, e-mail e WhatsApp",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.0.gdlupd"
 }
