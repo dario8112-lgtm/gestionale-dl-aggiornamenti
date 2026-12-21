@@ -1,8 +1,8 @@
 {
- "versione": "2.33.9",
- "sha256": "c16a269404c48c4315a1e3104137cf661d7d81c88bada55b1ee3b0d4a9fae56f",
- "firma": "hzm2JeM5xGIQRODMeh3WsIVSNCdqBe5vvI5/yrKay4aMAurHVP3TG3n1Tfe5nHt+Qxe0Pjo1LHRlSZQGjV4bCA==",
- "note": "Prezzo Amazon sempre IVA inclusa, anche con account Business",
- "data": "2026-12-19",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.33.9.gdlupd"
+ "versione": "2.34.0",
+ "sha256": "c26b8916d94d3cf94e134e9551a6f406815b6983dcc6b7d119c00971b01a6983",
+ "firma": "zDS7HqTt0C0vimbap8SADhW0XsuUlmZTqyy/O3dgPXE/RiQQBnr7p0NaefPPVkJ2JA82CcTsVt9mxLGkh5uwCQ==",
+ "note": "Prova Gestionale DL: pulsante Manda e-mail anche ai clienti già contattati",
+ "data": "2026-12-21",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.0.gdlupd"
 }
