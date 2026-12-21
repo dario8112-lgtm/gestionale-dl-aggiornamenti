@@ -1,8 +1,8 @@
 {
- "versione": "2.34.5",
- "sha256": "4d65feb4f34bb81606236aca03467e19d68c12fcbf00303d17989721af6e9530",
- "firma": "frotB7SaZG433WkTkP7nB5pW+AJ8og60kEMZOfTXoJ1N+uA0IyoHdId8jK10JZUTNa00o0eUTP5N0eM+iiYCBw==",
- "note": "Telefoni con IMEI: ogni IMEI il suo prodotto nei carichi (e-Pol, fatture, DDT); corretti gli arrivi agganciati al prodotto sbagliato",
+ "versione": "2.34.6",
+ "sha256": "00cb92af286d3d4d7bd85b1f8be0a0dbaabe5bb6af47848fb3e60551974369d2",
+ "firma": "ssL+jq7E28jmgdeE9zGd/t7t1pNG7Ogd6BYAvopuUXLyIosAKuPL+vjoe5Z9vOgTq9PRXuXvEReFcNAUL7KSDA==",
+ "note": "Movimenti magazzino: la categoria è quella scritta nella riga del documento (fattura, scontrino…), non solo quella del prodotto",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.6.gdlupd"
 }
