@@ -1,8 +1,8 @@
 {
- "versione": "2.34.3",
- "sha256": "3a90f0facb2082995b8638eb6d21e9b84d2c063d4d9c675d0251c6e37b27a913",
- "firma": "TgBxD/zk1HnZElypJX2NKP0JmYazQVMNeduYx2OdMOKbyS5CC1XlbvRIt2RM0EfQEJuerF/eFw8tapV5JS6BCA==",
+ "versione": "2.34.4",
+ "sha256": "91c455bc5f8d198b58a3472bc258044a40d31dc3fccf69290ae83848093800e3",
+ "firma": "AT3v4NTtnivHpnEQvXOk2w9pZDsqUTjivfmoVBa89QyXUpK8+R3iQmDasdwg/mdciX+/e4wyYF7wD6sOblxPDQ==",
  "note": "Anagrafica: pulsante Salva in fondo alla scheda, accanto ad Allegati",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.4.gdlupd"
 }
