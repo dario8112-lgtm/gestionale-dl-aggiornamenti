@@ -1,8 +1,8 @@
 {
- "versione": "2.34.1",
- "sha256": "db09f408716e1bd0b5e7f416bc2fa5960eeb222bc621cda1d05e887ea35d8c0e",
- "firma": "GPJyfc/k0HTVXYOjMM7Xz8WFyJz4NaGjPDsAbf5BCDhXcS4F296YFB/JsUXaq7KXI3eaXFYwReonpVjcL62QBA==",
- "note": "Manda e-mail: finestre in primo piano e elenco leggibile",
+ "versione": "2.34.2",
+ "sha256": "66922be6fa67a7da97d6ec495eb6fb018d2101f6af86cdc33701a0be45f5a68f",
+ "firma": "wUjJ1a07IQWID0xFPUriJLp4zyo++J5iBpaKk/4Y3BsxCi3pw2bDmfawT4Lva5fNz2bs/HUAFzymIbcuXYpyCA==",
+ "note": "Clienti e fornitori: salvataggio automatico dell'anagrafica, pulsante Salva in fondo",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.2.gdlupd"
 }
