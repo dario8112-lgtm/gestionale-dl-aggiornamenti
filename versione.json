@@ -1,8 +1,8 @@
 {
- "versione": "2.34.4",
- "sha256": "91c455bc5f8d198b58a3472bc258044a40d31dc3fccf69290ae83848093800e3",
- "firma": "AT3v4NTtnivHpnEQvXOk2w9pZDsqUTjivfmoVBa89QyXUpK8+R3iQmDasdwg/mdciX+/e4wyYF7wD6sOblxPDQ==",
- "note": "Anagrafica: pulsante Salva in fondo alla scheda, accanto ad Allegati",
+ "versione": "2.34.5",
+ "sha256": "4d65feb4f34bb81606236aca03467e19d68c12fcbf00303d17989721af6e9530",
+ "firma": "frotB7SaZG433WkTkP7nB5pW+AJ8og60kEMZOfTXoJ1N+uA0IyoHdId8jK10JZUTNa00o0eUTP5N0eM+iiYCBw==",
+ "note": "Telefoni con IMEI: ogni IMEI il suo prodotto nei carichi (e-Pol, fatture, DDT); corretti gli arrivi agganciati al prodotto sbagliato",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.34.5.gdlupd"
 }
