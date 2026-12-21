@@ -1,8 +1,8 @@
 {
- "versione": "2.35.0",
- "sha256": "bae6dd1c2d1d690efa9ac5f1493e29e907454f541d8948d93ed9974f2aba2345",
- "firma": "paQCwnEfgQAndHW9kTDrKhOScN14CiuGWTdFb1Jh+zCTVIb2hD7kN0UqCIgfowBke6dWAUHeL8UO6CgPKjmAAw==",
- "note": "Pagamento PayPal/Klarna: +5% automatico sulle righe e link di pagamento online (con QR) dal sito, su PDF, e-mail e WhatsApp",
+ "versione": "2.35.1",
+ "sha256": "f10f0e8edee1cde68b9b24cbbcfa124e890edecf4711d1fa4ad30acff2783ba0",
+ "firma": "Jh6+vwpah2Zafx6lEV6U9uV5if3oWo9sqSp5at4GoqJ2LNfK0AfdStFoD0hc+SvsVxu6wwEKU+AyT3cWqqWIDg==",
+ "note": "Link di pagamento: corretto l'errore 'Parametro non valido: billing'",
  "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.1.gdlupd"
 }
