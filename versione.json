@@ -1,8 +1,8 @@
 {
- "versione": "2.35.4",
- "sha256": "b027411f8ea855eb6005a1dd8fe12b7cf6e04132352f356d046f526a9e65d2e8",
- "firma": "rUqKbNrNWMaxi/+qvwHYxsLPAbk8znwQ5EOohHgNtZgwkCLtLhrH2mOzLQt47rCY1TBx5oI+YFKXE6KMorLLBg==",
- "note": "Export EBITDA: lette giuste le conferme e-Pol di telefoni usati (conto deposito, IVA al margine / reverse charge)",
+ "versione": "2.35.5",
+ "sha256": "852b1308b6635df4f84b5f177e79543dfd754fc158bd2f3c5b995c36e8ab4cfc",
+ "firma": "HczcSAePZ3B58agNhEShzLEynvK0B5+VlM6mao/jbhRK8EJxHnZGPXpQr9JzS3kdh9jCKnlPXC4Cix20yKtCAw==",
+ "note": "Fatture SDI fornitori con bonifico: registrate da saldare (non più pagate)",
  "data": "2026-12-22",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.5.gdlupd"
 }
