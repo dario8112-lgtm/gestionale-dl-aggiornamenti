@@ -1,8 +1,8 @@
 {
- "versione": "2.35.2",
- "sha256": "5b39fdc7582caa0061f658aaba730fa2a771f25a1248ce443cb966253eff4f7d",
- "firma": "OBtmwbTw+BBoK31o3NygDKpkrLTyCYNnXZzqAxN2BeJZyXjVufqUVi6ijCiWR2/qNQWdd83cJTtGAIBXTxUICw==",
- "note": "Export EBITDA: scelta 'solo fatture SDI' o 'ordini e-mail + SDI'; PDF compatto con un rigo per documento",
+ "versione": "2.35.3",
+ "sha256": "8c0a211904d7a76f569d06608aff857be6ee552f964fb55556a48a53c25e529d",
+ "firma": "gdGldpv87erHau+HlCpfVm7/TmZQwEqPGpIzCzuIVfIRyfsywvbSJGAShNqCH1vt3j8AuWfkuzsPFHkN0Km2Cg==",
+ "note": "Export EBITDA: la fattura SDI di un ordine già contato nel periodo precedente non viene contata di nuovo",
  "data": "2026-12-22",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.3.gdlupd"
 }
