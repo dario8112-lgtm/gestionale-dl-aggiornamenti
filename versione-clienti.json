@@ -1,8 +1,8 @@
 {
- "versione": "2.35.1",
- "sha256": "f10f0e8edee1cde68b9b24cbbcfa124e890edecf4711d1fa4ad30acff2783ba0",
- "firma": "Jh6+vwpah2Zafx6lEV6U9uV5if3oWo9sqSp5at4GoqJ2LNfK0AfdStFoD0hc+SvsVxu6wwEKU+AyT3cWqqWIDg==",
- "note": "Link di pagamento: corretto l'errore 'Parametro non valido: billing'",
- "data": "2026-12-21",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.1.gdlupd"
+ "versione": "2.35.2",
+ "sha256": "5b39fdc7582caa0061f658aaba730fa2a771f25a1248ce443cb966253eff4f7d",
+ "firma": "OBtmwbTw+BBoK31o3NygDKpkrLTyCYNnXZzqAxN2BeJZyXjVufqUVi6ijCiWR2/qNQWdd83cJTtGAIBXTxUICw==",
+ "note": "Export EBITDA: scelta 'solo fatture SDI' o 'ordini e-mail + SDI'; PDF compatto con un rigo per documento",
+ "data": "2026-12-22",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.2.gdlupd"
 }
