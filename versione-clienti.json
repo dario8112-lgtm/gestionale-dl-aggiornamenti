@@ -1,8 +1,8 @@
 {
- "versione": "2.38.2",
- "sha256": "ea79c9ebd4dca77d6fae3fabea29331e91fe2abf7f6f156236db660bf69ed853",
- "firma": "Tapy7Bggb98ag1iMPhgDu+vYG32cZAwDNVQgy2VoyOgWBDpoR2rg0cyndEV6Uiph9tZgBfrVVKEnz3AIBXR3Dw==",
- "note": "Pagamento online: il link chiede solo quanto resta da pagare (tolti gli acconti) e il QR si crea da solo quando stampi o mandi il documento",
+ "versione": "2.38.3",
+ "sha256": "1c2858a55de68d0bd84449876f34e8cb9384adb8f57fa8cd10bfb438ae58a754",
+ "firma": "+xTg4IoDuCQbCvrQH5/orlZRbRB421STciCcKOM1h5io6pN0DXRMqL6gG6YL9TQQeePK+TWwJGZgVaKWLp6XCw==",
+ "note": "Prodotti da fattura in PDF Life365: codice articolo giusto e codice a barre dal listino",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.3.gdlupd"
 }
