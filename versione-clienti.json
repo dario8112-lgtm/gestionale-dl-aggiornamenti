@@ -1,8 +1,8 @@
 {
- "versione": "2.35.5",
- "sha256": "852b1308b6635df4f84b5f177e79543dfd754fc158bd2f3c5b995c36e8ab4cfc",
- "firma": "HczcSAePZ3B58agNhEShzLEynvK0B5+VlM6mao/jbhRK8EJxHnZGPXpQr9JzS3kdh9jCKnlPXC4Cix20yKtCAw==",
- "note": "Fatture SDI fornitori con bonifico: registrate da saldare (non più pagate)",
- "data": "2026-12-22",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.35.5.gdlupd"
+ "versione": "2.36.0",
+ "sha256": "650660ee1699911e148a9e8105b13ce6f990ec1bbc94365541b539edddd4f577",
+ "firma": "5Ks+UTVIoWsVpMow2ZccHadct6YrQ2WI2fki3cLUMvwQuLbXDweGKxBhed+/KVoi06KOk9DoDvL8WEOoHF44CQ==",
+ "note": "Carica prodotti da fattura: codici a barre presi da soli dal listino del fornitore (Life365, Runner, Focelda…)",
+ "data": "2026-12-23",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.36.0.gdlupd"
 }
