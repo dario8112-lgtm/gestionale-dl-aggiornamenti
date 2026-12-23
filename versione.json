@@ -1,8 +1,8 @@
 {
- "versione": "2.38.1",
- "sha256": "a9d5b996db3eeeb29a26bcdd2dd3f47b5859cb295f025cc93039ac128c7f8daa",
- "firma": "9pCMABlesYoYI7bbe8SfM7XnewZYRIkYiZ4/+NxUodH9bKte/sZM+feWltwDMtDaZaMys+1wxJnP/0Hh7yf/Dw==",
- "note": "App sul telefono: i messaggi si aprono con WhatsApp Business (si sceglie in Altro)",
+ "versione": "2.38.2",
+ "sha256": "ea79c9ebd4dca77d6fae3fabea29331e91fe2abf7f6f156236db660bf69ed853",
+ "firma": "Tapy7Bggb98ag1iMPhgDu+vYG32cZAwDNVQgy2VoyOgWBDpoR2rg0cyndEV6Uiph9tZgBfrVVKEnz3AIBXR3Dw==",
+ "note": "Pagamento online: il link chiede solo quanto resta da pagare (tolti gli acconti) e il QR si crea da solo quando stampi o mandi il documento",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.2.gdlupd"
 }
