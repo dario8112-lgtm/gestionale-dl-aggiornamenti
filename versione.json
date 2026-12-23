@@ -1,8 +1,8 @@
 {
- "versione": "2.37.0",
- "sha256": "41ae47fb04ba38315b2660a2089d83be230d121a87ac2b77604c222e7a667193",
- "firma": "KmBdmnNSz5vhVp5ELimP2WY2bldxn9+0+LzZPwDkCo1Q0yXmGnaQsiQI+FKI0XsvDXHlwYtDK1GeJaHZcO8ECA==",
- "note": "App sul telefono: segna il pagamento delle fatture (anche acconti) dalla scheda della fattura",
+ "versione": "2.37.1",
+ "sha256": "a8eaf791c2fa782e89226780070453af68542b053386f90c8e6de5b9ac1da6ec",
+ "firma": "oxOtnmHLw+JHfbgMTpfHThgRqx9bpETAztigvZXdbj4gc3kew4D6grqFRiIsczFpaGIprxAVyDMdOR/5fj4BAg==",
+ "note": "App sul telefono: filtro Da pagare nelle fatture, con il totale da incassare",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.37.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.37.1.gdlupd"
 }
