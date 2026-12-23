@@ -1,8 +1,8 @@
 {
- "versione": "2.37.1",
- "sha256": "a8eaf791c2fa782e89226780070453af68542b053386f90c8e6de5b9ac1da6ec",
- "firma": "oxOtnmHLw+JHfbgMTpfHThgRqx9bpETAztigvZXdbj4gc3kew4D6grqFRiIsczFpaGIprxAVyDMdOR/5fj4BAg==",
- "note": "App sul telefono: filtro Da pagare nelle fatture, con il totale da incassare",
+ "versione": "2.38.0",
+ "sha256": "7ad2dc7d977bb3e0da39a438a9ab690cdf5dfbcb69fee225fffcd1ba79c9e1c3",
+ "firma": "JWcXZDy/BSzrcbjJuXuRgC6ry19Q37PM8BPFZsPlY5PI0v/BIj9NHZgHlUnklSglGwTPMbCMVC+srEAe6KtkCA==",
+ "note": "App sul telefono: solleciti di pagamento via WhatsApp o e-mail dalla scheda della fattura",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.37.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.0.gdlupd"
 }
