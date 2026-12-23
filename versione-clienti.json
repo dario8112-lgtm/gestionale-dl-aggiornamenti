@@ -1,8 +1,8 @@
 {
- "versione": "2.36.0",
- "sha256": "650660ee1699911e148a9e8105b13ce6f990ec1bbc94365541b539edddd4f577",
- "firma": "5Ks+UTVIoWsVpMow2ZccHadct6YrQ2WI2fki3cLUMvwQuLbXDweGKxBhed+/KVoi06KOk9DoDvL8WEOoHF44CQ==",
- "note": "Carica prodotti da fattura: codici a barre presi da soli dal listino del fornitore (Life365, Runner, Focelda…)",
+ "versione": "2.37.0",
+ "sha256": "41ae47fb04ba38315b2660a2089d83be230d121a87ac2b77604c222e7a667193",
+ "firma": "KmBdmnNSz5vhVp5ELimP2WY2bldxn9+0+LzZPwDkCo1Q0yXmGnaQsiQI+FKI0XsvDXHlwYtDK1GeJaHZcO8ECA==",
+ "note": "App sul telefono: segna il pagamento delle fatture (anche acconti) dalla scheda della fattura",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.36.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.37.0.gdlupd"
 }
