@@ -1,8 +1,8 @@
 {
- "versione": "2.38.3",
- "sha256": "1c2858a55de68d0bd84449876f34e8cb9384adb8f57fa8cd10bfb438ae58a754",
- "firma": "+xTg4IoDuCQbCvrQH5/orlZRbRB421STciCcKOM1h5io6pN0DXRMqL6gG6YL9TQQeePK+TWwJGZgVaKWLp6XCw==",
- "note": "Prodotti da fattura in PDF Life365: codice articolo giusto e codice a barre dal listino",
+ "versione": "2.38.4",
+ "sha256": "a69bddeaf0f65eec1d42ee3bf704796f1de07ff46ee59a544d9ec858275c2345",
+ "firma": "c+ie0DgovPmP/V4QEtVQHliD+DDR3aXx53Orx797Ho5EHwL0ZAoi8VtfsIll96LHNNaHdNziaiRasF49pgAvBw==",
+ "note": "Codice SDI: suggerimento automatico dalla prima lettera",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.4.gdlupd"
 }
