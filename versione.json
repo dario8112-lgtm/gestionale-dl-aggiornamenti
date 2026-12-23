@@ -1,8 +1,8 @@
 {
- "versione": "2.38.0",
- "sha256": "7ad2dc7d977bb3e0da39a438a9ab690cdf5dfbcb69fee225fffcd1ba79c9e1c3",
- "firma": "JWcXZDy/BSzrcbjJuXuRgC6ry19Q37PM8BPFZsPlY5PI0v/BIj9NHZgHlUnklSglGwTPMbCMVC+srEAe6KtkCA==",
- "note": "App sul telefono: solleciti di pagamento via WhatsApp o e-mail dalla scheda della fattura",
+ "versione": "2.38.1",
+ "sha256": "a9d5b996db3eeeb29a26bcdd2dd3f47b5859cb295f025cc93039ac128c7f8daa",
+ "firma": "9pCMABlesYoYI7bbe8SfM7XnewZYRIkYiZ4/+NxUodH9bKte/sZM+feWltwDMtDaZaMys+1wxJnP/0Hh7yf/Dw==",
+ "note": "App sul telefono: i messaggi si aprono con WhatsApp Business (si sceglie in Altro)",
  "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.1.gdlupd"
 }
