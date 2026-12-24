@@ -1,8 +1,8 @@
 {
- "versione": "2.39.0",
- "sha256": "275359633b87dbe7ee577c8b460ce0ee07d441264f3613e231ac8d80ae77646e",
- "firma": "buASQ+RTaNuZGQUQ6PfZuJl/KB4TFo5m/vE3YHL8EcFR1sCN3/I4TST8FPuuQVz+zlinwyf4BRhz7KVHgtp+AA==",
- "note": "Start: pannello scadenze antivirus Bitdefender con pro forma e avvisi",
+ "versione": "2.39.1",
+ "sha256": "2aa4f1feba7fd9ffc8790c21e6901f458e56775820c24d4c8ba3ef2e74c2f68b",
+ "firma": "nxw2aopxf8Phvj0Ttj2YkJObEZkrvEtSqQ+7L3ljPvdcKj5NSmiqHe2LNTZ6vrrT4oISJtOzRehMGr0xDcMPBw==",
+ "note": "Righe documento: spunta Crea prodotto per aggiungere al volo un articolo nuovo",
  "data": "2026-12-24",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.1.gdlupd"
 }
