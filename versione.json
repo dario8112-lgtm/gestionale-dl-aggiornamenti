@@ -1,8 +1,8 @@
 {
- "versione": "2.38.4",
- "sha256": "a69bddeaf0f65eec1d42ee3bf704796f1de07ff46ee59a544d9ec858275c2345",
- "firma": "c+ie0DgovPmP/V4QEtVQHliD+DDR3aXx53Orx797Ho5EHwL0ZAoi8VtfsIll96LHNNaHdNziaiRasF49pgAvBw==",
- "note": "Codice SDI: suggerimento automatico dalla prima lettera",
- "data": "2026-12-23",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.38.4.gdlupd"
+ "versione": "2.39.0",
+ "sha256": "275359633b87dbe7ee577c8b460ce0ee07d441264f3613e231ac8d80ae77646e",
+ "firma": "buASQ+RTaNuZGQUQ6PfZuJl/KB4TFo5m/vE3YHL8EcFR1sCN3/I4TST8FPuuQVz+zlinwyf4BRhz7KVHgtp+AA==",
+ "note": "Start: pannello scadenze antivirus Bitdefender con pro forma e avvisi",
+ "data": "2026-12-24",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.0.gdlupd"
 }
