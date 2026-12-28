@@ -1,8 +1,8 @@
 {
- "versione": "2.39.2",
- "sha256": "8f68122351af93791ef8149c61c5336f63f1235aeb061d91ff1019f536915513",
- "firma": "Bt/rc0BYuveHRyuEPu5XXzQ9DDFMFLncdrsbJe9va++0jm53Qik6n1v8JHU+IvkggV2xH3zd8sUABoc5giiOBg==",
- "note": "Fatture elettroniche: niente doppio invio allo SDI, su Start solo quelle da inviare",
- "data": "2026-12-27",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.2.gdlupd"
+ "versione": "2.39.3",
+ "sha256": "1bc809db9d54d5fb110aefdd62d492e9920c15109550135bd570677e473f6471",
+ "firma": "sxjXY6Jm9fp4EvdI1Xyv56C8eRSOcDX5wf4tRKm9WKt8Mg+6BTNo37EsDuHXIHlycUvrl8QaX2DRqJ5YS8U5CA==",
+ "note": "Carica prodotti da fattura: prezzo di vendita al cliente e codice a barre del fornitore sempre mantenuto",
+ "data": "2026-12-28",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.3.gdlupd"
 }
