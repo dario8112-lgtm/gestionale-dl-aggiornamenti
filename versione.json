@@ -1,8 +1,8 @@
 {
- "versione": "2.39.7",
- "sha256": "5b8a87dba1158cf7d918f447964d9e9d89d6425e6e3484e06887fb2a699e3682",
- "firma": "V6I1CJkrdUvTM+CVIjKhIgxtTviViUa3G4jO4voUHVkYATmKUTlWSEZC2TAitdNqNQkhhkmNTOG11M0GNx2KCg==",
- "note": "Messaggi ai clienti sempre con il lei",
+ "versione": "2.39.8",
+ "sha256": "628aa7875c57dda9a3b1e848ca12ed7b8cab116dea39becacb286be701a256c1",
+ "firma": "v5oIYeOt9bGurvtd5xo7ZeFEha/QGhW6t05Va5Bl1AKqHhRKNXmUp/2BLxYqUP9rcrRjQ+CT9rTpa5XtsUyIBw==",
+ "note": "Corretta la finestra E-mail della campagna: torna la riga con il PDF di presentazione e il pulsante Invia funziona",
  "data": "2026-12-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.8.gdlupd"
 }
