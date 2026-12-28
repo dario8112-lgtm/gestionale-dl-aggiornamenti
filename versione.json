@@ -1,8 +1,8 @@
 {
- "versione": "2.39.5",
- "sha256": "1accc6166cd9f48e8de5db07853a9a6a7d20ccecf0788a42fe8694a220ec2b1b",
- "firma": "AEsSK0ilElyLZdZnMwsqSGReYkAS6N8OnohAhITkSpSnjO+V7YLMnd1l0pgAMDwDOrHEAt6XgF7v5wZ2m1eDCA==",
- "note": "Chiusura e riapertura: niente programma rimasto acceso di nascosto ne finestra bianca",
+ "versione": "2.39.6",
+ "sha256": "08d84726aecc6f898c0f05ace0d1007c28cd73e6d090ddd607f7e249d57ea689",
+ "firma": "X8leVDVZ6E4bOAb2PdcELxLAzw40JzKCepD12wyW0qHXO9XT91+trqhWjNzXtndcqLFkDNecxBeZ/VHQCQjAAw==",
+ "note": "E-mail di presentazione: PDF sempre allegato",
  "data": "2026-12-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.6.gdlupd"
 }
