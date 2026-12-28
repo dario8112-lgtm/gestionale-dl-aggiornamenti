@@ -1,8 +1,8 @@
 {
- "versione": "2.39.6",
- "sha256": "08d84726aecc6f898c0f05ace0d1007c28cd73e6d090ddd607f7e249d57ea689",
- "firma": "X8leVDVZ6E4bOAb2PdcELxLAzw40JzKCepD12wyW0qHXO9XT91+trqhWjNzXtndcqLFkDNecxBeZ/VHQCQjAAw==",
- "note": "E-mail di presentazione: PDF sempre allegato",
+ "versione": "2.39.7",
+ "sha256": "5b8a87dba1158cf7d918f447964d9e9d89d6425e6e3484e06887fb2a699e3682",
+ "firma": "V6I1CJkrdUvTM+CVIjKhIgxtTviViUa3G4jO4voUHVkYATmKUTlWSEZC2TAitdNqNQkhhkmNTOG11M0GNx2KCg==",
+ "note": "Messaggi ai clienti sempre con il lei",
  "data": "2026-12-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.7.gdlupd"
 }
