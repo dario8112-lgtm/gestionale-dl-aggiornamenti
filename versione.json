@@ -1,8 +1,8 @@
 {
- "versione": "2.39.3",
- "sha256": "1bc809db9d54d5fb110aefdd62d492e9920c15109550135bd570677e473f6471",
- "firma": "sxjXY6Jm9fp4EvdI1Xyv56C8eRSOcDX5wf4tRKm9WKt8Mg+6BTNo37EsDuHXIHlycUvrl8QaX2DRqJ5YS8U5CA==",
- "note": "Carica prodotti da fattura: prezzo di vendita al cliente e codice a barre del fornitore sempre mantenuto",
+ "versione": "2.39.4",
+ "sha256": "3eb8d9ed07ca84837c9df3d6875097c3397b842c31c4089744bd314f96474837",
+ "firma": "4VUWnpUabFeWEppKMOZYCwurnRKr0Sf5S74h4FOrcpyVuayhr48yPXGe/CsVhd/q3LzL4tKUfr9XVVasGWHqCw==",
+ "note": "Start: riquadro scadenze Antivirus Android",
  "data": "2026-12-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.4.gdlupd"
 }
