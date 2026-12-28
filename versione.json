@@ -1,8 +1,8 @@
 {
- "versione": "2.39.4",
- "sha256": "3eb8d9ed07ca84837c9df3d6875097c3397b842c31c4089744bd314f96474837",
- "firma": "4VUWnpUabFeWEppKMOZYCwurnRKr0Sf5S74h4FOrcpyVuayhr48yPXGe/CsVhd/q3LzL4tKUfr9XVVasGWHqCw==",
- "note": "Start: riquadro scadenze Antivirus Android",
+ "versione": "2.39.5",
+ "sha256": "1accc6166cd9f48e8de5db07853a9a6a7d20ccecf0788a42fe8694a220ec2b1b",
+ "firma": "AEsSK0ilElyLZdZnMwsqSGReYkAS6N8OnohAhITkSpSnjO+V7YLMnd1l0pgAMDwDOrHEAt6XgF7v5wZ2m1eDCA==",
+ "note": "Chiusura e riapertura: niente programma rimasto acceso di nascosto ne finestra bianca",
  "data": "2026-12-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.5.gdlupd"
 }
