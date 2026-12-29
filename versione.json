@@ -1,8 +1,8 @@
 {
- "versione": "2.40.2",
- "sha256": "7890fafbacf99c6e47255153c6aa2dd2980d6244f9f2f84217541dd7bf28b3c5",
- "firma": "x11ZYWJfofrmLDCbpbl78cIldn3T1h7zlALS1k7smvDiOJTrX/1JhfbsSnPrO+ym+7/H5xwBgMr60EBlWIUGDA==",
- "note": "Touch: il buono compare nella stampa non fiscale e viene scalato anche salvando la vendita dopo la stampa",
+ "versione": "2.40.3",
+ "sha256": "3e36aafd36f25b2d0cac9ae3834d405bc05fbcc5e1b2b8ee435db6641901b9e3",
+ "firma": "0ee3zulfF2l8IOoNObZt9DMDuM3LbgHWzfPRiPFGk+ESuZqcDvRVYqGh2Go+Diyig5ydrYp63rd4yZ9bc+QJBA==",
+ "note": "Vendite con buono: alla cassa va solo quello che paga il cliente, nel gestionale resta la vendita intera",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.3.gdlupd"
 }
