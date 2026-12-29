@@ -1,8 +1,8 @@
 {
- "versione": "2.41.0",
- "sha256": "dc1382749e24d0f6920caba6b675db46f4b1c2220f19290602372aefc5e7ecf5",
- "firma": "Bi73YpHMq3DWuCtsOzrVGnGAdLjUUiFhw2c+yOkrYAxU8ORgohHpvGprIdGpPSJV1QSRk77GGhz4Rp+nNAxeDA==",
- "note": "Touch: resi completi. Con credito a favore del cliente si crea il buono o si rendono i soldi; con differenza da pagare alla cassa va solo la differenza; ricevuta dei prodotti per la garanzia",
+ "versione": "2.41.1",
+ "sha256": "1176699684acac737c3b0816d242839512ca3d485856219f9b11c4684cd71202",
+ "firma": "MU46M6KQQWSAC2Lm/jDCnO+5NrV4w8BXPuPGWmZsR7teU5TImc+1sXdPWpOK4uQ02MsmexKTFiN+GL5hpf+bBQ==",
+ "note": "Touch: con un reso, il tasto Stam crea e stampa subito il buono",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.41.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.41.1.gdlupd"
 }
