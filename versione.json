@@ -1,8 +1,8 @@
 {
- "versione": "2.41.2",
- "sha256": "6862b8e46a88fb2f5071e830c98506f9834107b45b60815d35ada0497d92ae22",
- "firma": "H6J/o/0VAFhR17N2HgsS5K1EhEjH1cgRyAg8RXwSlsWMtWNlaWJeNLKJ9n4EfExC9HVDmiNmEHi2eAv2XHX9AQ==",
- "note": "A chi proporre: tasto per escludere i clienti non adatti",
+ "versione": "2.42.0",
+ "sha256": "2d79aaabd3f02173409a9cf8d3ea2d4c35bd29877aa105e4f0db2f268f5f253f",
+ "firma": "uqKFVZrrKKbiTCyPmH0WKAxAvbTUL9H/fG4UTDSl+4xeCBKePXAetYN2IHAi1g/qKbAqNMzPNCFnW8PBgJeQAg==",
+ "note": "Carica prodotti da fattura: codici a barre Newtop presi dal sito; le cover vanno su COVER (SMARTPHONE) e COVER (LIBRO)",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.41.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.0.gdlupd"
 }
