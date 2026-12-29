@@ -1,8 +1,8 @@
 {
- "versione": "2.39.8",
- "sha256": "628aa7875c57dda9a3b1e848ca12ed7b8cab116dea39becacb286be701a256c1",
- "firma": "v5oIYeOt9bGurvtd5xo7ZeFEha/QGhW6t05Va5Bl1AKqHhRKNXmUp/2BLxYqUP9rcrRjQ+CT9rTpa5XtsUyIBw==",
- "note": "Corretta la finestra E-mail della campagna: torna la riga con il PDF di presentazione e il pulsante Invia funziona",
- "data": "2026-12-28",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.39.8.gdlupd"
+ "versione": "2.40.0",
+ "sha256": "d8ba4f604349c0403d94eeb13c5d25d2a0eb8056e5d2fdb489eb23b1ae4dc617",
+ "firma": "yFWOQoThorvDj7qCT+6+4zRvf0Ww8rSdwesUj8HXLlKJECoZTbZHKcXONVhQKs8tg9HtVEnjuMjGPMaIaY5UCQ==",
+ "note": "Touch: tasti Buono e +Buono per creare i buoni, accettarli come pagamento e scalare il credito; elenco buoni in altre funzioni",
+ "data": "2026-12-29",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.0.gdlupd"
 }
