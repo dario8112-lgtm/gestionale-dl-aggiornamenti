@@ -1,8 +1,8 @@
 {
- "versione": "2.42.2",
- "sha256": "0690042642c82a3a06b4216d5148c2bb99b9aa618f61ac35a7c43c90af8c75f4",
- "firma": "kI4KTz/scEMtTS0JC8kA8RXAifYOYgt9ZdZly3IkcA/mN55kkbYFUwN6iGIaCWkjP3MmnAHXstnDNv0goVRLBw==",
- "note": "Carica prodotti da fattura: nella casella Prodotto in magazzino si scrive per cercare tra i propri prodotti",
+ "versione": "2.42.3",
+ "sha256": "2efcd61495a753810f64a2da3b35edae9169d72b3025a683c2a4176cf41979cb",
+ "firma": "/USo2l9KGRpvvGWgqhG3dVjM3RSElaSFMyFUgZMirMNLntgLzYi/Ev30LPXgtDyqNtoHRCvvlhWBnbHOzFN2Dw==",
+ "note": "Carica prodotti da fattura: ricarico in percentuale o in euro, per riga o per tutte le righe",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.3.gdlupd"
 }
