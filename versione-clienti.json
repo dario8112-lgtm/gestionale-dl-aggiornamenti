@@ -1,8 +1,8 @@
 {
- "versione": "2.42.1",
- "sha256": "47fc44fdb837b1cf0d4bdd7685f73bc1b74a1e129dc323281118f56fd21246e6",
- "firma": "x/djlKov9NPPAYkyS313MGKxXjR53Sx45toVEj37Tem4j1gmfP0r9cZs7DFN0jV+V6RbAdFQmZhsRLVUtfBBDA==",
- "note": "Carica prodotti da fattura: cartucce e toner riconosciuti dal codice a barre anche se in archivio manca lo zero davanti; categorie più precise",
+ "versione": "2.42.2",
+ "sha256": "0690042642c82a3a06b4216d5148c2bb99b9aa618f61ac35a7c43c90af8c75f4",
+ "firma": "kI4KTz/scEMtTS0JC8kA8RXAifYOYgt9ZdZly3IkcA/mN55kkbYFUwN6iGIaCWkjP3MmnAHXstnDNv0goVRLBw==",
+ "note": "Carica prodotti da fattura: nella casella Prodotto in magazzino si scrive per cercare tra i propri prodotti",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.2.gdlupd"
 }
