@@ -1,8 +1,8 @@
 {
- "versione": "2.42.3",
- "sha256": "2efcd61495a753810f64a2da3b35edae9169d72b3025a683c2a4176cf41979cb",
- "firma": "/USo2l9KGRpvvGWgqhG3dVjM3RSElaSFMyFUgZMirMNLntgLzYi/Ev30LPXgtDyqNtoHRCvvlhWBnbHOzFN2Dw==",
- "note": "Carica prodotti da fattura: ricarico in percentuale o in euro, per riga o per tutte le righe",
+ "versione": "2.42.4",
+ "sha256": "1cc0671228d8184fe8b60b50358306416f600a9cc8ead64eb8675d9ff1de99c9",
+ "firma": "JXI/q5eawlTElPnUNw5jNvUDmcdCWjAi5vZeUfqmHT/CotaH+/HOH3tqujlOsrxqm6yqWHZ6t23j+YZaYfNjCw==",
+ "note": "Assistenze: il lavoro non ha costo d'acquisto e il guadagno è calcolato di conseguenza; se c'è un ricambio il programma chiede quanto è costato",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.4.gdlupd"
 }
