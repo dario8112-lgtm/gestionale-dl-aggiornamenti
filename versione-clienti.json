@@ -1,8 +1,8 @@
 {
- "versione": "2.40.1",
- "sha256": "d37257167d0720b20095c9b8d8da0015641062cddb7f92f0b130a79aeada79e8",
- "firma": "gUAySgZAd46KkpYq1bNul7JLLAGsLjoAiWRXFdudnqykzbRDIdhUsRC69/jv5gPiOHN3SBxphSdtfIkQ8CyQDA==",
- "note": "Buoni: si possono accettare e registrare anche i buoni vecchi, scrivendo numero e importo",
+ "versione": "2.40.2",
+ "sha256": "7890fafbacf99c6e47255153c6aa2dd2980d6244f9f2f84217541dd7bf28b3c5",
+ "firma": "x11ZYWJfofrmLDCbpbl78cIldn3T1h7zlALS1k7smvDiOJTrX/1JhfbsSnPrO+ym+7/H5xwBgMr60EBlWIUGDA==",
+ "note": "Touch: il buono compare nella stampa non fiscale e viene scalato anche salvando la vendita dopo la stampa",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.2.gdlupd"
 }
