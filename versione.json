@@ -1,8 +1,8 @@
 {
- "versione": "2.40.4",
- "sha256": "f24cbb5f3b6cb9ae1136cf0f3c2d4d6a11b73c6ff6ed25ccbe8db958897191d6",
- "firma": "rnvMg4hHQIqC0LciUmWxkENKTdoMHt5VD8aNeU8ojDamLNzltSCHwtFxZL/p8oVBGOOhN/XJ7JX280DIT5b1BQ==",
- "note": "Vendite con buono: stampa insieme la ricevuta con i prodotti per la garanzia e il buono con il credito rimasto",
+ "versione": "2.40.5",
+ "sha256": "b28787bec46a3d8625c79f698807d399fe185f6652b45ac356db5b32821a33d2",
+ "firma": "yQH0tDAZzPgD9iW7JX9bTxThZL4vxUmI1XqUQUo5OthdkxU/O26EF7CZ7ZkUJwdVHpqC2qtxjQzBYs/FVbZ2Dw==",
+ "note": "Vendite con buono: il buono e il credito rimasto compaiono tra le righe del documento; avviso se una vendita pagata con quel buono e' stata eliminata",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.5.gdlupd"
 }
