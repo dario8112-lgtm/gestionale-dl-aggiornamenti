@@ -1,8 +1,8 @@
 {
- "versione": "2.42.4",
- "sha256": "1cc0671228d8184fe8b60b50358306416f600a9cc8ead64eb8675d9ff1de99c9",
- "firma": "JXI/q5eawlTElPnUNw5jNvUDmcdCWjAi5vZeUfqmHT/CotaH+/HOH3tqujlOsrxqm6yqWHZ6t23j+YZaYfNjCw==",
- "note": "Assistenze: il lavoro non ha costo d'acquisto e il guadagno è calcolato di conseguenza; se c'è un ricambio il programma chiede quanto è costato",
+ "versione": "2.42.5",
+ "sha256": "c446c538785e0c55a24cdfa29d6510f7e33e5cd3c0d4ae36079a6c5c151b4080",
+ "firma": "UQILUKP/v6iZTfI5u2BpIa4Ra8jHhij5IkdhLlPnwzzFUrU77g0Pyg42eTVTlc2RpVoeaCLroYq1OJl1AUbwCw==",
+ "note": "Assistenza a domicilio: il costo è quello scritto nell'articolo (quanto si paga al tecnico)",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.4.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.5.gdlupd"
 }
