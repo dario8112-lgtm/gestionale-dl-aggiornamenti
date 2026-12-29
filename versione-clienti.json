@@ -1,8 +1,8 @@
 {
- "versione": "2.40.5",
- "sha256": "b28787bec46a3d8625c79f698807d399fe185f6652b45ac356db5b32821a33d2",
- "firma": "yQH0tDAZzPgD9iW7JX9bTxThZL4vxUmI1XqUQUo5OthdkxU/O26EF7CZ7ZkUJwdVHpqC2qtxjQzBYs/FVbZ2Dw==",
- "note": "Vendite con buono: il buono e il credito rimasto compaiono tra le righe del documento; avviso se una vendita pagata con quel buono e' stata eliminata",
+ "versione": "2.41.0",
+ "sha256": "dc1382749e24d0f6920caba6b675db46f4b1c2220f19290602372aefc5e7ecf5",
+ "firma": "Bi73YpHMq3DWuCtsOzrVGnGAdLjUUiFhw2c+yOkrYAxU8ORgohHpvGprIdGpPSJV1QSRk77GGhz4Rp+nNAxeDA==",
+ "note": "Touch: resi completi. Con credito a favore del cliente si crea il buono o si rendono i soldi; con differenza da pagare alla cassa va solo la differenza; ricevuta dei prodotti per la garanzia",
  "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.40.5.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.41.0.gdlupd"
 }
