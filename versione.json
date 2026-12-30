@@ -1,8 +1,8 @@
 {
- "versione": "2.42.5",
- "sha256": "c446c538785e0c55a24cdfa29d6510f7e33e5cd3c0d4ae36079a6c5c151b4080",
- "firma": "UQILUKP/v6iZTfI5u2BpIa4Ra8jHhij5IkdhLlPnwzzFUrU77g0Pyg42eTVTlc2RpVoeaCLroYq1OJl1AUbwCw==",
- "note": "Assistenza a domicilio: il costo è quello scritto nell'articolo (quanto si paga al tecnico)",
- "data": "2026-12-29",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.5.gdlupd"
+ "versione": "2.42.6",
+ "sha256": "bb7e562cac7d3bc8cdfa220f79ac031ded5383b8d5545cc2bf503f22db275840",
+ "firma": "MjT0USC80akaelOr+cPXWdGrm3MY517RgAOD8ai7mml+6jmmQWr4JJhKmvldQ5ZP5FRFDzQvlKjd7gyp6GedCA==",
+ "note": "Carica prodotti da fattura: il prezzo d'acquisto del pezzo viene scritto anche nell'ordine e nella vendita in cui è stato usato",
+ "data": "2026-12-30",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.6.gdlupd"
 }
