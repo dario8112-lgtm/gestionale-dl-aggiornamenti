@@ -1,8 +1,8 @@
 {
- "versione": "2.43.2",
- "sha256": "3df9790e5af645b484e15eb068b69269cd3bc6da58c2e563a99f3ee965bf4850",
- "firma": "jYkE9VeFc7yLe9Jv7M8Yf70li8pxZeFfDrxDCyn2lqAavupd6NJFr05PVwZRnK/sWquR3ajD2R7jYLn7KAGkAg==",
- "note": "Registratore di cassa: ricariche e SIM sul reparto indicato nella tabella Aliquote IVA per l'articolo 74",
+ "versione": "2.43.3",
+ "sha256": "4831af64f91f82ac68438c54ac3692adce681eec2bb44fb0e7d86726f7306ba9",
+ "firma": "afkMAN9bQyMzRqatozaAGfNGJs5Evn6zUNZy07164EklvhJo7DYLPHEoc3c2AyIQSvplqlakGvyNWmhMTqyTAQ==",
+ "note": "Registratore di cassa: ricariche e SIM di nuovo sul reparto non soggetto (4)",
  "data": "2026-12-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.43.2.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.43.3.gdlupd"
 }
