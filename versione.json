@@ -1,8 +1,8 @@
 {
- "versione": "2.42.7",
- "sha256": "cc3d70eb76d9b7f36133a58eac5e7d939de1279af24408c2994636349eed9bde",
- "firma": "btBJNl6r82uyEo1Uv6BqY9g7kVZ6MKKytorwKSw2uhUMFYG/q7pPvFHS56yorAMFY29CISLPpcLBUHgWTFY+CA==",
- "note": "Antivirus Android: contate anche le vendite dell'articolo PROTEZIONE DISPOSITIVO",
+ "versione": "2.43.0",
+ "sha256": "8bf6523c01776576d4339dffeb6f98db95e367952c4fcc1754054b704070c36e",
+ "firma": "pSTvCrSshaNkSUQMhNKmQwHInK0QsCSy44i4Y8SWCGXcoD8o0y8qN7Z8kiMwpvFajNbtSLhh5q2lRSygLxQJAA==",
+ "note": "Registratore di cassa: ogni vendita segna se e quando lo scontrino è stato inviato e che cosa è stato mandato; elenco in Strumenti",
  "data": "2026-12-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.7.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.43.0.gdlupd"
 }
