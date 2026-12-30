@@ -1,8 +1,8 @@
 {
- "versione": "2.43.1",
- "sha256": "315446b36be606a86d99783f5d19323d67710342a2b23315e87e77425a002056",
- "firma": "/rO+nnBSOLWFUekl0eLJ4sXnFXsh0VghEnS4QuYbuCoFbqcYxb+CWeskDx0j5zn6xMJGl0EbabsBX3nZtHNXAg==",
- "note": "Registratore di cassa: reparto scelto per prodotto (ricariche e SIM)",
+ "versione": "2.43.2",
+ "sha256": "3df9790e5af645b484e15eb068b69269cd3bc6da58c2e563a99f3ee965bf4850",
+ "firma": "jYkE9VeFc7yLe9Jv7M8Yf70li8pxZeFfDrxDCyn2lqAavupd6NJFr05PVwZRnK/sWquR3ajD2R7jYLn7KAGkAg==",
+ "note": "Registratore di cassa: ricariche e SIM sul reparto indicato nella tabella Aliquote IVA per l'articolo 74",
  "data": "2026-12-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.43.1.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.43.2.gdlupd"
 }
