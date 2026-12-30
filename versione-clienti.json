@@ -1,8 +1,8 @@
 {
- "versione": "2.43.3",
- "sha256": "4831af64f91f82ac68438c54ac3692adce681eec2bb44fb0e7d86726f7306ba9",
- "firma": "afkMAN9bQyMzRqatozaAGfNGJs5Evn6zUNZy07164EklvhJo7DYLPHEoc3c2AyIQSvplqlakGvyNWmhMTqyTAQ==",
- "note": "Registratore di cassa: ricariche e SIM di nuovo sul reparto non soggetto (4)",
+ "versione": "2.44.0",
+ "sha256": "728b20642c01a18f7e8164b93a72b8b254730548bf6a93cf5562656d6b714201",
+ "firma": "o4h+S8qAu2QQqqz/LH8c9sqj3irxwVparn2nUhCAIj/mC2Th2VetdMuXOQi//4o64gg0u6v+ju3Y+l4hFd19DQ==",
+ "note": "Scadenzario pagamenti: PDF con l'elenco dei documenti e gli importi, cartella con le fatture, elenco da copiare",
  "data": "2026-12-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.43.3.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.44.0.gdlupd"
 }
