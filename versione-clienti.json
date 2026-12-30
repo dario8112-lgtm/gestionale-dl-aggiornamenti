@@ -1,8 +1,8 @@
 {
- "versione": "2.42.6",
- "sha256": "bb7e562cac7d3bc8cdfa220f79ac031ded5383b8d5545cc2bf503f22db275840",
- "firma": "MjT0USC80akaelOr+cPXWdGrm3MY517RgAOD8ai7mml+6jmmQWr4JJhKmvldQ5ZP5FRFDzQvlKjd7gyp6GedCA==",
- "note": "Carica prodotti da fattura: il prezzo d'acquisto del pezzo viene scritto anche nell'ordine e nella vendita in cui è stato usato",
+ "versione": "2.42.7",
+ "sha256": "cc3d70eb76d9b7f36133a58eac5e7d939de1279af24408c2994636349eed9bde",
+ "firma": "btBJNl6r82uyEo1Uv6BqY9g7kVZ6MKKytorwKSw2uhUMFYG/q7pPvFHS56yorAMFY29CISLPpcLBUHgWTFY+CA==",
+ "note": "Antivirus Android: contate anche le vendite dell'articolo PROTEZIONE DISPOSITIVO",
  "data": "2026-12-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.6.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.42.7.gdlupd"
 }
