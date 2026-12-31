@@ -1,8 +1,8 @@
 {
- "versione": "2.44.0",
- "sha256": "728b20642c01a18f7e8164b93a72b8b254730548bf6a93cf5562656d6b714201",
- "firma": "o4h+S8qAu2QQqqz/LH8c9sqj3irxwVparn2nUhCAIj/mC2Th2VetdMuXOQi//4o64gg0u6v+ju3Y+l4hFd19DQ==",
- "note": "Scadenzario pagamenti: PDF con l'elenco dei documenti e gli importi, cartella con le fatture, elenco da copiare",
- "data": "2026-12-30",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.44.0.gdlupd"
+ "versione": "2.45.0",
+ "sha256": "1b71c8f9da1233a65f230bbb4102dd21a64dc690b7cf337527de593cc0a7575f",
+ "firma": "vPKnj7hxtvCW6PRYwlCzJ4wjm2azSaY9UGgFwdMuDOjN52O5zQzf/4p3s7FgxFXUAzXEe9o4eUFs4VAxBdbxDg==",
+ "note": "Registro e-mail e risposte (archivio DL SAS): tutte le e-mail inviate, chi ha risposto e cosa, respinte e richieste di non ricevere altre comunicazioni",
+ "data": "2026-12-31",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.45.0.gdlupd"
 }
