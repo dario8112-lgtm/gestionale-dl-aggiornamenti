@@ -1,8 +1,8 @@
 {
- "versione": "2.45.0",
- "sha256": "1b71c8f9da1233a65f230bbb4102dd21a64dc690b7cf337527de593cc0a7575f",
- "firma": "vPKnj7hxtvCW6PRYwlCzJ4wjm2azSaY9UGgFwdMuDOjN52O5zQzf/4p3s7FgxFXUAzXEe9o4eUFs4VAxBdbxDg==",
- "note": "Registro e-mail e risposte (archivio DL SAS): tutte le e-mail inviate, chi ha risposto e cosa, respinte e richieste di non ricevere altre comunicazioni",
+ "versione": "2.46.0",
+ "sha256": "1c4b5e4bf90d062d01900289e12155d6106d408d3a129adea9ddc23c57c9471e",
+ "firma": "88LC+Anif+vB6VF8Su/XLULIHGLuTJz7unt/b8TmCV3uB/Inqtod1Nt0ubEIovtyTgNQooG7LYA+t7GWzy4nBw==",
+ "note": "Clienti da contattare (archivio DL SAS, menu Strumenti): elenco da Excel da controllare e spuntare, invio e-mail con un tasto e WhatsApp",
  "data": "2026-12-31",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.45.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.46.0.gdlupd"
 }
