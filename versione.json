@@ -1,8 +1,8 @@
 {
- "versione": "2.46.0",
- "sha256": "1c4b5e4bf90d062d01900289e12155d6106d408d3a129adea9ddc23c57c9471e",
- "firma": "88LC+Anif+vB6VF8Su/XLULIHGLuTJz7unt/b8TmCV3uB/Inqtod1Nt0ubEIovtyTgNQooG7LYA+t7GWzy4nBw==",
- "note": "Clienti da contattare (archivio DL SAS, menu Strumenti): elenco da Excel da controllare e spuntare, invio e-mail con un tasto e WhatsApp",
+ "versione": "2.46.1",
+ "sha256": "0c7ac0f032592294d598fa6d823569df038d37246e53331aa9d489ffa8fb1b25",
+ "firma": "YAu/wOlsneqgbhaJy/s2cKlRLPZpGwfdhBmFCgPowWZQg3Id7vxQiPcw8N1RqrtgIomqTcrO4gvtSIbd6O4UAg==",
+ "note": "Clienti da contattare: nuovi testi con tutti i servizi e il gestionale, pulsante Testi, presentazione PDF allegata",
  "data": "2026-12-31",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.46.0.gdlupd"
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.46.1.gdlupd"
 }
