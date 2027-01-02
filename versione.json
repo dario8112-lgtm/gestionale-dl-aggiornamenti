@@ -1,8 +1,8 @@
 {
- "versione": "2.46.1",
- "sha256": "0c7ac0f032592294d598fa6d823569df038d37246e53331aa9d489ffa8fb1b25",
- "firma": "YAu/wOlsneqgbhaJy/s2cKlRLPZpGwfdhBmFCgPowWZQg3Id7vxQiPcw8N1RqrtgIomqTcrO4gvtSIbd6O4UAg==",
- "note": "Clienti da contattare: nuovi testi con tutti i servizi e il gestionale, pulsante Testi, presentazione PDF allegata",
- "data": "2026-12-31",
- "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.46.1.gdlupd"
+ "versione": "2.46.2",
+ "sha256": "a883b81fbc87e93e00102d7b8745fc46f3b75cde91e331cc847fbd1012180e7f",
+ "firma": "TNvtWrtKRf60bvc6r3LYXL6iwpSePp88SomjDeoWOZalS1YvECdcbQ9pYJZW803geXGxCg3uI9Nf9blqRGi5Dw==",
+ "note": "Scontrini: si sceglie quali utenti possono farli (Mouse: La-Bancone, Affari di Famiglia: CASSA)",
+ "data": "2027-01-02",
+ "url": "https://raw.githubusercontent.com/dario8112-lgtm/gestionale-dl-aggiornamenti/main/GestionaleDL_2.46.2.gdlupd"
 }
